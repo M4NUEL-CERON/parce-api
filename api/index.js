@@ -13,7 +13,7 @@ const recursos = Object.fromEntries(
 const normalizar = (s) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/[\s_-]+/g, ' ').trim();
 
 // Parámetros que no son filtros por campo
-const ESPECIALES = new Set(['ruta', 'limit', 'offset']);
+const ESPECIALES = new Set(['ruta', 'cerca', 'limit', 'offset']);
 // Los datos solo cambian con cada deploy, y Vercel estrena caché en cada deploy
 const CACHE = 'public, max-age=300, s-maxage=86400';
 
@@ -23,6 +23,13 @@ export function delDia(lista, fecha = new Date()) {
   return lista[dia % lista.length];
 }
 const hastaMedianoche = () => 86400 - Math.floor(((Date.now() - 5 * 3600e3) % 86400e3) / 1000);
+
+// Distancia en km sobre la Tierra entre dos puntos (haversine)
+function km(lat1, lon1, lat2, lon2) {
+  const r = Math.PI / 180;
+  const a = Math.sin(((lat2 - lat1) * r) / 2) ** 2 + Math.cos(lat1 * r) * Math.cos(lat2 * r) * Math.sin(((lon2 - lon1) * r) / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(a));
+}
 
 // "12" → 12, ausente → undefined, cualquier otra cosa → NaN
 const entero = (v) => (v === null ? undefined : /^\d+$/.test(v) ? Number(v) : NaN);
@@ -52,6 +59,17 @@ export default function handler(req, res) {
       // Si hay coincidencias exactas mandan: ?departamento=santander no trae Norte de Santander.
       const exactos = campo === 'q' ? [] : resultado.filter((x) => texto(x) === v);
       resultado = exactos.length ? exactos : resultado.filter((x) => texto(x).includes(v));
+    }
+
+    // ?cerca=lat,lon ordena del más cercano al más lejano y agrega distancia_km
+    const cerca = url.searchParams.get('cerca');
+    if (cerca !== null) {
+      const [lat, lon] = cerca.split(',').map((n) => (n.trim() ? Number(n) : NaN));
+      if (!(Math.abs(lat) <= 90 && Math.abs(lon) <= 180)) return res.status(400).json({ error: 'Use ?cerca=lat,lon, ej. ?cerca=4.61,-74.08' });
+      resultado = resultado
+        .filter((x) => typeof x.lat === 'number')
+        .map((x) => ({ ...x, distancia_km: Math.round(km(lat, lon, x.lat, x.lon) * 10) / 10 }))
+        .sort((a, b) => a.distancia_km - b.distancia_km);
     }
 
     const offset = entero(url.searchParams.get('offset')), limit = entero(url.searchParams.get('limit'));

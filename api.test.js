@@ -67,6 +67,16 @@ test('cada item tiene id único', () => {
     assert.equal(new Set(ids).size, ids.length, `${f}: ids repetidos`);
   }
 });
+test('cerca: municipio más cercano a unas coordenadas', () => {
+  const [bogota] = llamar('/api/municipios?cerca=4.61,-74.08&limit=1').body;
+  assert.equal(bogota.id, '11001');
+  assert.ok(bogota.distancia_km < 10);
+  const chia = llamar('/api/municipios?cerca=4.86,-74.05&departamento=cundinamarca&limit=3').body;
+  assert.equal(chia[0].nombre, 'Chía');
+  assert.ok(chia.every((m, i) => m.departamento === 'cundinamarca' && (!i || m.distancia_km >= chia[i - 1].distancia_km)));
+  for (const malo of ['abc', '4.6', '100,0', '4.6,']) assert.equal(llamar(`/api/municipios?cerca=${malo}`).code, 400);
+  assert.deepEqual(llamar('/api/dichos?cerca=4.61,-74.08').body, []); // sin coordenadas, nada que ordenar
+});
 test('limit y offset paginan y X-Total-Count dice cuántos hay', () => {
   const todos = llamar('/api/municipios').body;
   const r = llamar('/api/municipios?limit=5&offset=10');

@@ -147,6 +147,15 @@
     .poblados span { color: var(--muted); font-variant-numeric: tabular-nums; }
     .ficha .api { font: .8rem "JetBrains Mono", monospace; color: var(--muted); overflow-wrap: anywhere; }
     .ficha .api a { color: var(--azul); }
+    #ubicar { width: 100%; margin-bottom: 22px; }
+    .aqui { border: 2.5px dashed var(--verde); border-radius: 18px; padding: 16px 18px; margin: 0 0 22px; }
+    .aqui > strong { display: block; font-size: 1.15rem; }
+    .aqui > span { display: block; color: var(--muted); font-size: .9rem; margin-bottom: 12px; }
+    .aqui ul { margin: 0 0 14px; padding-left: 20px; } .aqui ul:last-child { margin-bottom: 0; }
+    .aqui li { margin: 4px 0; }
+    .enlace { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-align: left; cursor: pointer; text-decoration: underline wavy var(--amarillo); text-underline-offset: 4px; }
+    .enlace:hover { text-decoration-color: var(--rojo); }
+    .enlace:focus-visible { outline: 3px solid var(--azul); outline-offset: 2px; border-radius: 4px; }
 
     /* Devs */
     .devs { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
@@ -280,6 +289,7 @@
           </div>
         </div>
         <aside class="ficha" aria-live="polite">
+          <button class="btn primario" id="ubicar">📍 ¿Dónde estoy? Así se habla aquí</button>
           <label for="depto">Departamento</label>
           <select id="depto"><option value="">Todo el país</option></select>
           <div id="ficha"></div>
@@ -358,7 +368,7 @@
       ['/api/dichos?q=plata', 'buscar'], ['/api/dichos/no-dar-papaya', 'por id'],
       ['/api/platos/hoy', 'plato del día'], ['/api/platos?region=tolima', 'por región'], ['/api/platos/ajiaco', 'receta'],
       ['/api/departamentos/antioquia', 'departamento'], ['/api/municipios?departamento=quindio', 'municipios'], ['/api/rios/magdalena', 'río'],
-      ['/api/municipios?limit=5&offset=100', 'paginado'],
+      ['/api/municipios?cerca=6.25,-75.57&limit=3', 'más cercanos'], ['/api/municipios?limit=5&offset=100', 'paginado'],
     ];
 
     const llenar = (el, items) => el.replaceChildren(...items.map((t) => Object.assign(document.createElement('li'), { textContent: t })));
@@ -448,7 +458,16 @@
     }
 
     let ficha = () => {}; // se reemplaza cuando cargan los datos
+    let elegir = (id) => ficha(id || null); // el mapa 3D la reemplaza para levantar el departamento
+    let marcar = () => {}; // y esta para clavar el alfiler de "usted está aquí"
+    let aqui = null, locales = null; // municipio del usuario, y los dichos y platos para cruzar con él
     const cacheMunis = {};
+    const sin = (s) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+    const CAFETERO = ['caldas', 'quindio', 'risaralda'];
+    // "Antioquia y Eje Cafetero (paisa)" → ["antioquia", "eje cafetero"], y cada parte se cruza con el departamento
+    const deAqui = (region, d) => sin(region).replace(/\(.*\)/, '').split(/ y |,/).map((s) => s.trim()).some((s) => s && (
+      sin(d.nombre).startsWith(s) || sin(d.capital).startsWith(s) || (s === 'costa caribe' && d.region === 'Caribe') ||
+      (s === 'pacifico' && d.region === 'Pacífica') || (s === 'eje cafetero' && CAFETERO.includes(d.id))));
 
     async function iniciar() {
       const [topo, deptos, rios, capitales] = await Promise.all(
@@ -474,7 +493,8 @@
           return;
         }
         const d = porId[id];
-        f.innerHTML = `<span class="region"></span><h3></h3><p class="capital"></p>
+        f.innerHTML = `<div class="aqui" hidden><strong></strong><span></span><h4>Así se habla por acá</h4><ul class="dichos-aqui"></ul><h4>Para comer</h4><ul class="platos-aqui"></ul></div>
+          <span class="region"></span><h3></h3><p class="capital"></p>
           <dl class="cifras">${cifra('Población 2026', num.format(d.poblacion_2026))}${cifra('Superficie', num.format(d.superficie_km2) + ' km²')}${cifra('Habitantes por km²', num.format(Math.round(d.poblacion_2026 / d.superficie_km2)))}${cifra('Municipios', d.municipios)}</dl>
           <h4>Ríos principales</h4><ul class="etiquetas"></ul>
           <h4>Municipios más poblados</h4><ul class="poblados"><li>Cargando…</li></ul>
@@ -485,6 +505,25 @@
         const ul = f.querySelector('.etiquetas');
         if (d.rios.length) ul.replaceChildren(...d.rios.map((r) => Object.assign(document.createElement('li'), { textContent: rioNombre[r] })));
         else ul.outerHTML = '<p class="capital">Ninguno de los ríos del mapa pasa por aquí.</p>';
+        if (aqui?.departamento === id && locales) {
+          const caja = f.querySelector('.aqui');
+          caja.hidden = false;
+          caja.querySelector('strong').textContent = '📍 Usted está en ' + aqui.nombre;
+          caja.querySelector('span').textContent = `A ${num.format(aqui.distancia_km)} km del centro del municipio`;
+          const enlaces = (ul, items, texto, abrir) => {
+            if (!items.length) { ul.previousElementSibling.remove(); ul.remove(); return; } // sin título vacío
+            ul.replaceChildren(...items.map((x) => {
+              const li = document.createElement('li'), b = Object.assign(document.createElement('button'), { className: 'enlace', textContent: texto(x) });
+              b.onclick = () => abrir(x); li.append(b); return li;
+            }));
+          };
+          // Sin dichos de la región, los que se entienden en todo el país
+          const dichos = locales.dichos.filter((x) => deAqui(x.region, d));
+          if (!dichos.length) caja.querySelector('h4').textContent = 'Por acá se entiende lo de todo el país';
+          enlaces(caja.querySelector('.dichos-aqui'), (dichos.length ? dichos : locales.dichos.filter((x) => x.region === 'Todo el país')).slice(0, 4), (x) => x.dicho,
+            (x) => { mostrar(x, 'Dicho de su región'); scrollTo({ top: 0, behavior: 'smooth' }); });
+          enlaces(caja.querySelector('.platos-aqui'), locales.platos.filter((x) => deAqui(x.region, d)), (x) => x.nombre, abrirPlato);
+        }
         try {
           const munis = cacheMunis[id] ??= await fetch('/api/municipios?departamento=' + id).then((r) => r.json());
           if ($('depto').value !== id) return; // el usuario ya eligió otro
@@ -495,6 +534,26 @@
         } catch { f.querySelector('.poblados').innerHTML = '<li>No cargaron los municipios.</li>'; }
       };
       ficha(null);
+      $('depto').onchange = (e) => elegir(e.target.value);
+
+      $('ubicar').onclick = () => {
+        const boton = $('ubicar'), texto = boton.textContent;
+        if (!navigator.geolocation) return toast('Su navegador no comparte la ubicación');
+        const listo = () => { boton.disabled = false; boton.textContent = texto; };
+        boton.disabled = true; boton.textContent = '📍 Buscando…';
+        navigator.geolocation.getCurrentPosition(async ({ coords }) => {
+          try {
+            [[aqui], locales] = await Promise.all([
+              fetch(`/api/municipios?cerca=${coords.latitude},${coords.longitude}&limit=1`).then((r) => r.json()),
+              locales ?? Promise.all(['/api/dichos', '/api/platos'].map((u) => fetch(u).then((r) => r.json()))).then(([dichos, platos]) => ({ dichos, platos })),
+            ]);
+            if (aqui.distancia_km > 50) toast('Parece que está fuera de Colombia. Le muestro lo más cerca');
+            elegir(aqui.departamento);
+            marcar(aqui);
+          } catch { toast('Uy, no encontré dónde está'); }
+          listo();
+        }, () => { toast('Sin permiso de ubicación no puedo, parce'); listo(); }, { timeout: 15000, maximumAge: 600000 });
+      };
 
       let THREE, OrbitControls, Line2, LineMaterial, LineGeometry;
       try {
@@ -610,27 +669,39 @@
         return { g, dueño };
       });
 
+      // Alfiler verde y más alto de "usted está aquí"
+      const matYo = new THREE.MeshStandardMaterial({ roughness: 0.4 });
+      const yo = { g: new THREE.Group(), dueño: null };
+      const bolaYo = new THREE.Mesh(new THREE.SphereGeometry(0.12, 16, 12), matYo);
+      bolaYo.position.z = 0.4; bolaYo.castShadow = true;
+      yo.g.add(new THREE.Mesh(palo.clone().scale(1, 1, 1.5), matPalo), bolaYo);
+      marcar = (m) => {
+        const [x, y] = proyectar([m.lon, m.lat], m.departamento === 'san-andres');
+        yo.g.position.set(x, y, 0);
+        yo.dueño = pieza(m.departamento);
+        if (!alfileres.includes(yo)) { escena.add(yo.g); alfileres.push(yo); }
+      };
+      if (aqui) marcar(aqui); // si se ubicó antes de que cargara el 3D
       function colores() { // toma la paleta de la página, también en modo oscuro
         const tarjeta = new THREE.Color(css('--card')), fg = new THREE.Color(css('--fg'));
         tinta.color.set(fg); matRecuadro.color.set(fg); matPalo.color.set(fg);
         document.fonts.ready.then(() => pintarRotulos(css('--fg')));
-        matCabeza.color.set(css('--rojo')); matRio.color.set(css('--azul'));
+        matCabeza.color.set(css('--rojo')); matRio.color.set(css('--azul')); matYo.color.set(css('--verde'));
         for (const p of piezas) { p.suave = tarjeta.clone().lerp(p.base, 0.42); p.ladoColor = p.base.clone().lerp(fg, 0.45); }
       }
       colores();
       matchMedia('(prefers-color-scheme: dark)').addEventListener('change', colores);
 
-      let modo = 'plano', sobre = null, elegida = null;
+      let modo = 'plano', sobre = null, elegida = $('depto').value || null; // pudo elegir en la lista antes del 3D
       document.querySelectorAll('[data-modo]').forEach((b) => b.onclick = () => {
         modo = b.dataset.modo;
         document.querySelectorAll('[data-modo]').forEach((x) => x.setAttribute('aria-pressed', x === b));
       });
 
-      function elegir(id) {
+      elegir = (id) => {
         elegida = id || null;
         ficha(elegida);
-      }
-      $('depto').onchange = (e) => elegir(e.target.value);
+      };
 
       const rayo = new THREE.Raycaster(), puntero = new THREE.Vector2();
       const tocar = (e) => {
