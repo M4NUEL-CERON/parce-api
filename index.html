@@ -157,6 +157,16 @@
     .enlace:hover { text-decoration-color: var(--rojo); }
     .enlace:focus-visible { outline: 3px solid var(--azul); outline-offset: 2px; border-radius: 4px; }
 
+    /* Quiz */
+    .quiz { max-width: 760px; }
+    .quiz h3 { margin-top: 16px; }
+    .opciones { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0; }
+    .opciones .btn { text-align: left; font-size: .98rem; }
+    .opciones .btn:disabled { cursor: default; transform: none; box-shadow: 3px 3px 0 var(--fg); }
+    .opciones .btn.bien { background: var(--verde); color: var(--sobre); }
+    .opciones .btn.mal { background: var(--rojo); color: var(--sobre); }
+    #quiz-significado:empty { display: none; }
+
     /* Tarjeta para el README */
     .readme { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: center; margin-top: 56px; }
     .readme img { display: block; width: 100%; height: auto; }
@@ -183,6 +193,7 @@
 
     @media (max-width: 800px) {
       .hero, .devs, .mapa, .readme { grid-template-columns: 1fr; gap: 40px; }
+      .opciones { grid-template-columns: 1fr; }
       .lienzo { aspect-ratio: 4 / 5; }
       .hero { padding-top: 16px; }
       .destacado { transform: none; padding: 28px 22px; margin-top: 30px; }
@@ -200,7 +211,7 @@
   <div class="wrap">
     <nav>
       <span>🦜 Parce API</span>
-      <span class="links"><a href="#dichos">Dichos</a><a href="#platos">Platos</a><a href="#mapa">Mapa</a><a href="#devs">Para devs</a><a href="https://github.com/M4NUEL-CERON/parce-api">GitHub</a></span>
+      <span class="links"><a href="#dichos">Dichos</a><a href="#quiz">Quiz</a><a href="#platos">Platos</a><a href="#mapa">Mapa</a><a href="#devs">Para devs</a><a href="https://github.com/M4NUEL-CERON/parce-api">GitHub</a></span>
     </nav>
 
     <header class="hero">
@@ -252,6 +263,18 @@
       <p class="sub"><span id="total">…</span> dichos, y cada día llegan más. Toque uno para verlo en grande.</p>
       <input class="buscar" id="buscar" type="search" placeholder="Buscar: papaya, plata, Antioquia, costa…" aria-label="Buscar dichos">
       <div class="grid" id="grid"></div>
+    </section>
+
+    <section id="quiz">
+      <h2>¿De dónde es este dicho? 🤔</h2>
+      <p class="sub">Adivine en qué región se dice. A ver si usted sí es tan colombiano como dice.</p>
+      <div class="ficha quiz" aria-live="polite">
+        <span class="chip" id="marcador">0 aciertos de 0</span>
+        <h3 id="quiz-dicho">Cargando…</h3>
+        <div class="opciones" id="opciones"></div>
+        <p class="capital" id="quiz-significado"></p>
+        <button class="btn primario" id="siguiente" hidden>Siguiente →</button>
+      </div>
     </section>
 
     <section id="platos">
@@ -390,6 +413,38 @@
     $('md').textContent = md;
     $('copiar-md').onclick = async () => { try { await navigator.clipboard.writeText(md); toast('¡Copiado, parce! ✅'); } catch { toast('No se pudo copiar'); } };
 
+    // Quiz: la región sin la nota de "ya se dice en todo el país", para no repetir opciones
+    const etiqueta = (r) => r.replace(/,[^)]*\)/, ')');
+    const barajar = (l) => l.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
+    let aciertos = 0, intentos = 0, enJuego = null;
+    function pregunta() {
+      const regionales = todos.filter((d) => !d.region.startsWith('Todo el país') && d !== enJuego);
+      const d = enJuego = regionales[Math.floor(Math.random() * regionales.length)];
+      const correcta = etiqueta(d.region);
+      const otras = barajar([...new Set(todos.filter((x) => !x.region.startsWith('Todo el país')).map((x) => etiqueta(x.region)))].filter((r) => r !== correcta)).slice(0, 3);
+      $('quiz-dicho').textContent = '“' + d.dicho + '”';
+      $('quiz-significado').textContent = '';
+      $('siguiente').hidden = true;
+      $('opciones').replaceChildren(...barajar([correcta, ...otras]).map((r) => {
+        const b = Object.assign(document.createElement('button'), { className: 'btn', textContent: r });
+        b.onclick = () => {
+          const bien = r === correcta;
+          intentos++; aciertos += bien;
+          $('opciones').querySelectorAll('button').forEach((x) => {
+            x.disabled = true;
+            if (x.textContent === correcta) { x.classList.add('bien'); x.textContent = '✓ ' + x.textContent; }
+          });
+          if (!bien) { b.classList.add('mal'); b.textContent = '✗ ' + b.textContent; }
+          $('marcador').textContent = `${aciertos} ${aciertos === 1 ? 'acierto' : 'aciertos'} de ${intentos}`;
+          $('quiz-significado').textContent = (bien ? '¡Eso, parce! ' : `Nooo, es de ${correcta}. `) + d.significado;
+          $('siguiente').hidden = false;
+          $('siguiente').focus();
+        };
+        return b;
+      }));
+    }
+    $('siguiente').onclick = pregunta;
+
     const llenar = (el, items) => el.replaceChildren(...items.map((t) => Object.assign(document.createElement('li'), { textContent: t })));
     function abrirPlato(p) {
       const d = $('receta');
@@ -440,6 +495,7 @@
         const frases = lista.map((d) => `<span>${d.dicho.replace(/[<&]/g, '')}</span>`).join('');
         $('cinta').innerHTML = frases + frases; // duplicado para que el loop no tenga salto
         pintarGrid();
+        pregunta();
         probar('/api/dichos/hoy', document.querySelector('.endpoints li:nth-child(2) button'));
       } catch { $('dicho').textContent = 'Uy, no cargó. Recargue la página.'; }
     })();
