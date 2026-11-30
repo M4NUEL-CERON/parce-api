@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import handler, { delDia } from './api/index.js';
 
 function llamar(url) {
-  const res = { headers: {}, setHeader(k, v) { this.headers[k] = v; }, status(c) { this.code = c; return this; }, json(b) { this.body = b; return this; } };
+  const res = { headers: {}, setHeader(k, v) { this.headers[k] = v; }, status(c) { this.code = c; return this; }, json(b) { this.body = b; return this; }, send(b) { this.body = b; return this; } };
   return handler({ url }, res);
 }
 
@@ -86,6 +86,16 @@ test('limit y offset paginan y X-Total-Count dice cuántos hay', () => {
   assert.equal(llamar('/api/municipios?offset=1120').body.length, todos.length - 1120);
   assert.equal(llamar('/api/municipios?limit=-1').code, 400);
   assert.equal(llamar('/api/municipios?limit=uno').code, 400);
+});
+test('tarjeta SVG del dicho', () => {
+  const r = llamar('/api/dichos/no-dar-papaya.svg');
+  assert.match(r.headers['Content-Type'], /^image\/svg\+xml/);
+  assert.match(r.body, /^<svg[^>]+xmlns=/);
+  assert.match(r.body, /No dar papaya/);
+  assert.match(llamar('/api/dichos/hoy.svg').body, /DICHO DEL DÍA/);
+  assert.equal(llamar('/api/dichos/no-existe.svg').code, 404);
+  assert.equal(llamar('/api/platos/ajiaco.svg').code, 404); // solo dichos
+  for (const d of llamar('/api/dichos').body) assert.doesNotMatch(llamar(`/api/dichos/${d.id}.svg`).body, /&(?!#\d+;)|<(?!\/?(svg|style|clipPath|rect|g|text|tspan)[\s>])/);
 });
 test('caché: random nunca, hoy hasta medianoche, el resto un día en el CDN', () => {
   assert.equal(llamar('/api/dichos/random').headers['Cache-Control'], 'no-store');

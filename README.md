@@ -29,8 +29,17 @@ Las fotos de los platos son de Wikimedia Commons; cada plato trae su autor y lic
 | `GET /api/rios` | Ríos principales: longitud, desembocadura, vertiente y departamentos que cruzan |
 | `GET /api/municipios?cerca=lat,lon` | Ordena del más cercano al más lejano y agrega `distancia_km`. Con `&limit=1`, el municipio donde está: `/api/municipios?cerca=4.61,-74.08&limit=1` |
 | `GET /api/<recurso>?limit=10&offset=20` | Pagina cualquier lista. El header `X-Total-Count` dice cuántos hay en total |
+| `GET /api/dichos/hoy.svg` | El dicho del día como imagen, para un README (también `random.svg` y `<id>.svg`) |
 | `GET /mapa/colombia.topo.json` | Fronteras de los departamentos y trazado de los ríos en TopoJSON (86 KB). Cada forma trae el `id` del departamento o río |
 | `GET /api/<recurso>?<campo>=valor` | Filtra por cualquier campo, sin importar tildes ni mayúsculas, y con espacios o guiones (`Valle del Cauca` = `valle-del-cauca`). Ej. `/api/platos?region=tolima`, `/api/municipios?departamento=boyaca&capital=true`, `/api/municipios?departamento_codigo=19`. Si hay coincidencias exactas, solo trae esas: `?departamento=santander` no incluye Norte de Santander. Se combina con `?q=` |
+
+### El dicho del día en su README
+
+[![Dicho del día](https://parce-api.vercel.app/api/dichos/hoy.svg)](https://parce-api.vercel.app)
+
+```md
+[![Dicho del día](https://parce-api.vercel.app/api/dichos/hoy.svg)](https://parce-api.vercel.app)
+```
 
 Las respuestas se guardan un día en el CDN (cada deploy lo renueva), `/hoy` hasta la medianoche de Colombia y `/random` nunca.
 

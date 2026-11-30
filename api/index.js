@@ -34,6 +34,39 @@ function km(lat1, lon1, lat2, lon2) {
 // "12" → 12, ausente → undefined, cualquier otra cosa → NaN
 const entero = (v) => (v === null ? undefined : /^\d+$/.test(v) ? Number(v) : NaN);
 
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
+function envolver(texto, max) {
+  const lineas = [];
+  for (const p of texto.split(' ')) {
+    const u = lineas.length - 1;
+    if (u >= 0 && (lineas[u] + ' ' + p).length <= max) lineas[u] += ' ' + p;
+    else lineas.push(p);
+  }
+  return lineas;
+}
+
+// Tarjeta SVG del dicho para pegar en un README: <img src=".../api/dichos/hoy.svg">
+export function tarjeta(d, chip) {
+  const titulo = envolver(d.dicho, 38), texto = envolver(d.significado, 64);
+  const yTexto = 110 + titulo.length * 36, alto = yTexto + texto.length * 24 + 52;
+  const lineas = (ls, x, y, paso) => ls.map((l, i) => `<tspan x="${x}" y="${y + i * paso}">${esc(l)}</tspan>`).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="${alto}" viewBox="0 0 600 ${alto}" role="img" aria-label="${esc(d.dicho)}: ${esc(d.significado)}">
+<style>
+.fondo{fill:#fff8e7;stroke:#1a1714}.titulo{fill:#1a1714}.texto,.pie{fill:#6e655a}
+@media (prefers-color-scheme:dark){.fondo{fill:#1e1b17;stroke:#f6efe0}.titulo{fill:#f6efe0}.texto,.pie{fill:#a89f8e}}
+text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+</style>
+<clipPath id="r"><rect x="1.5" y="1.5" width="597" height="${alto - 3}" rx="22"/></clipPath>
+<rect class="fondo" x="1.5" y="1.5" width="597" height="${alto - 3}" rx="22" stroke-width="3"/>
+<g clip-path="url(#r)"><rect width="300" height="10" fill="#ffcd00"/><rect x="300" width="150" height="10" fill="#0b3d91"/><rect x="450" width="150" height="10" fill="#d7263d"/></g>
+<rect x="32" y="34" width="${Math.round(chip.length * 10.5) + 30}" height="26" rx="13" fill="#d7263d"/>
+<text x="46" y="52" fill="#fff" font-size="12" font-weight="800" letter-spacing="1.4">${esc(chip.toUpperCase())}</text>
+<text class="titulo" font-size="30" font-weight="800">${lineas(titulo, 32, 104, 36)}</text>
+<text class="texto" font-size="17">${lineas(texto, 32, yTexto, 24)}</text>
+<text class="pie" x="32" y="${alto - 24}" font-size="13">🦜 parce-api.vercel.app</text>
+</svg>`;
+}
+
 export default function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Expose-Headers', 'X-Total-Count');
@@ -81,10 +114,15 @@ export default function handler(req, res) {
     return res.status(200).json(resultado);
   }
 
-  const id = accion;
+  const svg = nombre === 'dichos' && accion.endsWith('.svg');
+  const id = svg ? accion.slice(0, -4) : accion;
   const item = id === 'hoy' ? delDia(lista) : id === 'random' ? lista[Math.floor(Math.random() * lista.length)] : lista.find((x) => x.id === id);
   if (!item) return res.status(404).json({ error: `No encontré "${accion}"` });
 
   res.setHeader('Cache-Control', id === 'random' ? 'no-store' : id === 'hoy' ? `public, max-age=0, s-maxage=${hastaMedianoche()}` : CACHE);
+  if (svg) {
+    res.setHeader('Content-Type', 'image/svg+xml; charset=utf-8');
+    return res.status(200).send(tarjeta(item, id === 'hoy' ? 'Dicho del día' : id === 'random' ? 'Dicho al azar' : 'Dicho colombiano'));
+  }
   return res.status(200).json(item);
 }

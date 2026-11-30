@@ -157,6 +157,12 @@
     .enlace:hover { text-decoration-color: var(--rojo); }
     .enlace:focus-visible { outline: 3px solid var(--azul); outline-offset: 2px; border-radius: 4px; }
 
+    /* Tarjeta para el README */
+    .readme { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: center; margin-top: 56px; }
+    .readme img { display: block; width: 100%; height: auto; }
+    .readme h3 { font-size: 1.6rem; margin: 0 0 8px; }
+    .readme code { display: block; font: .8rem/1.6 "JetBrains Mono", monospace; background: #1a1714; color: #f6efe0; border-radius: 14px; padding: 14px 16px; margin-bottom: 16px; overflow-wrap: anywhere; }
+
     /* Devs */
     .devs { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
     .endpoints { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
@@ -176,7 +182,7 @@
     .toast.ver { transform: translate(-50%, 0); }
 
     @media (max-width: 800px) {
-      .hero, .devs, .mapa { grid-template-columns: 1fr; gap: 40px; }
+      .hero, .devs, .mapa, .readme { grid-template-columns: 1fr; gap: 40px; }
       .lienzo { aspect-ratio: 4 / 5; }
       .hero { padding-top: 16px; }
       .destacado { transform: none; padding: 28px 22px; margin-top: 30px; }
@@ -304,6 +310,15 @@
         <ul class="endpoints" id="endpoints"></ul>
         <div class="consola" aria-live="polite"><span class="url" id="url"></span><pre id="respuesta"></pre></div>
       </div>
+      <div class="readme">
+        <img src="/api/dichos/hoy.svg" width="600" height="250" loading="lazy" alt="Tarjeta con el dicho del día y su significado">
+        <div>
+          <h3>El dicho del día en su README</h3>
+          <p class="sub">Una imagen que cambia sola cada medianoche. Péguela en su perfil de GitHub o en cualquier Markdown:</p>
+          <code id="md"></code>
+          <button class="btn" id="copiar-md">Copiar 📋</button>
+        </div>
+      </div>
     </section>
 
     <div class="trenza" aria-hidden="true"></div>
@@ -370,6 +385,10 @@
       ['/api/departamentos/antioquia', 'departamento'], ['/api/municipios?departamento=quindio', 'municipios'], ['/api/rios/magdalena', 'río'],
       ['/api/municipios?cerca=6.25,-75.57&limit=3', 'más cercanos'], ['/api/municipios?limit=5&offset=100', 'paginado'],
     ];
+
+    const md = '[![Dicho del día](https://parce-api.vercel.app/api/dichos/hoy.svg)](https://parce-api.vercel.app)';
+    $('md').textContent = md;
+    $('copiar-md').onclick = async () => { try { await navigator.clipboard.writeText(md); toast('¡Copiado, parce! ✅'); } catch { toast('No se pudo copiar'); } };
 
     const llenar = (el, items) => el.replaceChildren(...items.map((t) => Object.assign(document.createElement('li'), { textContent: t })));
     function abrirPlato(p) {
