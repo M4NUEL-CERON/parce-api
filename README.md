@@ -27,8 +27,11 @@ Las fotos de los platos son de Wikimedia Commons; cada plato trae su autor y lic
 | `GET /api/departamentos` | Los 32 departamentos y Bogotá D.C.: código DANE, capital, región, población 2026, superficie, número de municipios y ríos |
 | `GET /api/municipios` | Los 1.122 municipios y áreas no municipalizadas de la DIVIPOLA, con coordenadas y población 2026. El `id` es el código DANE: `/api/municipios/05001` |
 | `GET /api/rios` | Ríos principales: longitud, desembocadura, vertiente y departamentos que cruzan |
+| `GET /api/<recurso>?limit=10&offset=20` | Pagina cualquier lista. El header `X-Total-Count` dice cuántos hay en total |
 | `GET /mapa/colombia.topo.json` | Fronteras de los departamentos y trazado de los ríos en TopoJSON (86 KB). Cada forma trae el `id` del departamento o río |
 | `GET /api/<recurso>?<campo>=valor` | Filtra por cualquier campo, sin importar tildes ni mayúsculas, y con espacios o guiones (`Valle del Cauca` = `valle-del-cauca`). Ej. `/api/platos?region=tolima`, `/api/municipios?departamento=boyaca&capital=true`, `/api/municipios?departamento_codigo=19`. Si hay coincidencias exactas, solo trae esas: `?departamento=santander` no incluye Norte de Santander. Se combina con `?q=` |
+
+Las respuestas se guardan un día en el CDN (cada deploy lo renueva), `/hoy` hasta la medianoche de Colombia y `/random` nunca.
 
 ```js
 const dicho = await (await fetch('https://parce-api.vercel.app/api/dichos/hoy')).json();

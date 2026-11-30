@@ -67,3 +67,20 @@ test('cada item tiene id único', () => {
     assert.equal(new Set(ids).size, ids.length, `${f}: ids repetidos`);
   }
 });
+test('limit y offset paginan y X-Total-Count dice cuántos hay', () => {
+  const todos = llamar('/api/municipios').body;
+  const r = llamar('/api/municipios?limit=5&offset=10');
+  assert.deepEqual(r.body, todos.slice(10, 15));
+  assert.equal(r.headers['X-Total-Count'], String(todos.length));
+  assert.equal(llamar('/api/municipios?departamento=quindio&limit=2').headers['X-Total-Count'], '12');
+  assert.equal(llamar('/api/municipios?offset=1120').body.length, todos.length - 1120);
+  assert.equal(llamar('/api/municipios?limit=-1').code, 400);
+  assert.equal(llamar('/api/municipios?limit=uno').code, 400);
+});
+test('caché: random nunca, hoy hasta medianoche, el resto un día en el CDN', () => {
+  assert.equal(llamar('/api/dichos/random').headers['Cache-Control'], 'no-store');
+  const hoy = Number(llamar('/api/dichos/hoy').headers['Cache-Control'].match(/s-maxage=(\d+)/)[1]);
+  assert.ok(hoy > 0 && hoy <= 86400);
+  assert.match(llamar('/api/municipios').headers['Cache-Control'], /s-maxage=86400/);
+  assert.equal(llamar('/api/nada').headers['Cache-Control'], undefined);
+});

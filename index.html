@@ -358,6 +358,7 @@
       ['/api/dichos?q=plata', 'buscar'], ['/api/dichos/no-dar-papaya', 'por id'],
       ['/api/platos/hoy', 'plato del día'], ['/api/platos?region=tolima', 'por región'], ['/api/platos/ajiaco', 'receta'],
       ['/api/departamentos/antioquia', 'departamento'], ['/api/municipios?departamento=quindio', 'municipios'], ['/api/rios/magdalena', 'río'],
+      ['/api/municipios?limit=5&offset=100', 'paginado'],
     ];
 
     const llenar = (el, items) => el.replaceChildren(...items.map((t) => Object.assign(document.createElement('li'), { textContent: t })));
