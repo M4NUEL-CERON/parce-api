@@ -107,5 +107,13 @@
   { "id": "caer-gordo", "dicho": "Caer gordo", "significado": "Que alguien le resulte antipático.", "ejemplo": "Ese man me cae gordo, siempre se cree más que todos.", "region": "Todo el país" },
   { "id": "estar-en-la-inmunda", "dicho": "Estar en la inmunda", "significado": "Estar en una situación muy mala, sobre todo sin plata.", "ejemplo": "Después de pagar el arriendo quedé en la inmunda.", "region": "Todo el país" },
   { "id": "hacer-la-gestion", "dicho": "Hacer la gestión", "significado": "Intentar algo o mover influencias para lograrlo.", "ejemplo": "No sé si nos dejen entrar, pero voy a hacer la gestión.", "region": "Todo el país" },
-  { "id": "ser-berraco", "dicho": "Ser berraco", "significado": "Ser muy capaz y valiente; estar berraco es estar muy enojado.", "ejemplo": "Mi abuela sacó adelante a seis hijos sola, una berraca.", "region": "Santander (santandereano)" }
+  { "id": "ser-berraco", "dicho": "Ser berraco", "significado": "Ser muy capaz y valiente; estar berraco es estar muy enojado.", "ejemplo": "Mi abuela sacó adelante a seis hijos sola, una berraca.", "region": "Santander (santandereano)" },
+  { "id": "pispo", "dicho": "Pispo", "significado": "Bonito, chévere, bien arreglado.", "ejemplo": "¡Qué carro tan pispo el que se compró!", "region": "Antioquia y Eje Cafetero (paisa)" },
+  { "id": "pelao", "dicho": "Pelao", "significado": "Niño o muchacho joven.", "ejemplo": "Ese pelao juega bola desde que tenía cinco años.", "region": "Costa Caribe (costeño)" },
+  { "id": "chirriado", "dicho": "Chirriado", "significado": "Chévere, bonito o gracioso.", "ejemplo": "Sumercé, qué chirriado le quedó ese saco.", "region": "Boyacá y Cundinamarca (boyaco)" },
+  { "id": "ois", "dicho": "¡Oís!", "significado": "Llamado valluno para pedir atención, con voseo.", "ejemplo": "¡Oís, vení que te tengo un chisme!", "region": "Valle del Cauca (valluno)" },
+  { "id": "guache", "dicho": "Guache", "significado": "Persona grosera, burda o de malos modales.", "ejemplo": "No sea guache, mano, pida las cosas por favor.", "region": "Santander (santandereano)" },
+  { "id": "ey-primo", "dicho": "¡Ey, primo!", "significado": "Saludo del Pacífico: a los amigos se les dice primo o prima aunque no sean familia.", "ejemplo": "¡Ey, primo! ¿Vamos a ver el Petronio esta noche?", "region": "Pacífico (chocoano y bonaverense)" },
+  { "id": "opita", "dicho": "Opita", "significado": "Persona del Huila o del Tolima; también su forma de ser alegre y fiestera.", "ejemplo": "En San Pedro los opitas no paran de bailar sanjuanero.", "region": "Tolima y Huila (opita)" },
+  { "id": "guate", "dicho": "Guate", "significado": "Así le dice el llanero a la gente del interior, de la montaña.", "ejemplo": "Ese guate no aguanta ni media hora de sol en el hato.", "region": "Meta, Casanare y Arauca (llanero)" }
 ]
