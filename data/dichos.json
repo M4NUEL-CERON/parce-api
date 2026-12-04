@@ -133,5 +133,13 @@
   { "id": "al-pelo", "dicho": "Al pelo", "significado": "Perfecto, quedó muy bien.", "ejemplo": "Ese sancocho te quedó al pelo, compa.", "region": "Costa Caribe (costeño)" },
   { "id": "mano", "dicho": "Mano / mana", "significado": "Forma cariñosa de llamar a un amigo o amiga, como hermano.", "ejemplo": "¿Qué más, mano? ¿Vamos pa' las fiestas de San Pedro?", "region": "Tolima y Huila (opita)" },
   { "id": "catire", "dicho": "Catire", "significado": "Persona de pelo claro o mono.", "ejemplo": "El catire ese es el mejor coleador del pueblo.", "region": "Meta, Casanare y Arauca (llanero)" },
-  { "id": "cotizas", "dicho": "Cotizas", "significado": "Sandalias tradicionales del llanero, de suela y tiras.", "ejemplo": "Se puso las cotizas y el sombrero pa' bailar joropo.", "region": "Meta, Casanare y Arauca (llanero)" }
+  { "id": "cotizas", "dicho": "Cotizas", "significado": "Sandalias tradicionales del llanero, de suela y tiras.", "ejemplo": "Se puso las cotizas y el sombrero pa' bailar joropo.", "region": "Meta, Casanare y Arauca (llanero)" },
+  { "id": "parce", "dicho": "Parce / parcero", "significado": "Amigo, compañero. Nació en Medellín y hoy se dice en todo el país.", "ejemplo": "¿Qué más, parce? ¿Nos vemos en el parque?", "region": "Antioquia y Eje Cafetero (paisa)" },
+  { "id": "cucho", "dicho": "Cucho / cucha", "significado": "Papá o mamá; también cualquier persona mayor.", "ejemplo": "Hoy no salgo, que la cucha está de cumpleaños.", "region": "Antioquia y Eje Cafetero (paisa)" },
+  { "id": "montanero", "dicho": "Montañero", "significado": "Persona del campo; también se le dice a alguien con modales toscos.", "ejemplo": "No sea montañero y salude a la gente.", "region": "Antioquia y Eje Cafetero (paisa)" },
+  { "id": "embejucarse", "dicho": "Embejucarse", "significado": "Ponerse bravo, enojarse mucho.", "ejemplo": "Se embejucó porque le dañaron la moto.", "region": "Antioquia y Eje Cafetero (paisa)" },
+  { "id": "mecato", "dicho": "Mecato", "significado": "Paquetes, dulces y antojos para comer entre comidas.", "ejemplo": "Llevemos mecato pa' la película.", "region": "Antioquia y Eje Cafetero (paisa)" },
+  { "id": "que-jartera", "dicho": "¡Qué jartera!", "significado": "Qué aburrimiento o qué fastidio.", "ejemplo": "Otra reunión de dos horas, ¡qué jartera!", "region": "Antioquia y Eje Cafetero (paisa)" },
+  { "id": "corotos", "dicho": "Corotos", "significado": "Las cosas o pertenencias de alguien.", "ejemplo": "Recoja sus corotos que ya nos vamos.", "region": "Antioquia y Eje Cafetero (paisa)" },
+  { "id": "embolatarse", "dicho": "Embolatarse", "significado": "Perderse, distraerse o enredarse con algo.", "ejemplo": "Me embolaté hablando y se me pasó el bus.", "region": "Antioquia y Eje Cafetero (paisa)" }
 ]
