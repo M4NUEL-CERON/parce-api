@@ -870,5 +870,111 @@
       "licencia": "CC BY 2.0",
       "fuente": "https://commons.wikimedia.org/wiki/File:Arepa_de_chocolo.jpg"
     }
+  },
+  {
+    "id": "ternera-a-la-llanera",
+    "nombre": "Ternera a la llanera (mamona)",
+    "region": "Meta, Casanare y Arauca",
+    "descripcion": "Ternera en grandes presas ensartadas en chuzos de madera y asada lentamente junto a la leña durante horas. El plato de las fiestas llaneras.",
+    "ingredientes": [
+      "5 kg de ternera en presas grandes (costilla, pecho, pierna)",
+      "Sal gruesa",
+      "Cerveza (opcional, para rociar)",
+      "Yuca cocida, papa y plátano para acompañar",
+      "Ají llanero"
+    ],
+    "preparacion": [
+      "Corta la carne en presas grandes sin quitarle el cuero ni la grasa.",
+      "Sálala bien con sal gruesa.",
+      "Ensarta las presas en chuzos de madera y clávalos inclinados alrededor de una fogata de leña.",
+      "Asa a fuego lento 4 a 6 horas, girando los chuzos y rociando con cerveza de vez en cuando.",
+      "Sirve con yuca, papa, plátano y ají."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ternera_a_la_llanera.jpg/960px-Ternera_a_la_llanera.jpg",
+      "autor": "Dansar",
+      "licencia": "CC BY-SA 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Ternera_a_la_llanera.jpg"
+    }
+  },
+  {
+    "id": "cachapa",
+    "nombre": "Cachapa",
+    "region": "Meta, Casanare y Arauca",
+    "descripcion": "Torta dulce de maíz tierno molido, cocinada en budare o plancha y doblada con queso llanero adentro.",
+    "ingredientes": [
+      "4 tazas de granos de maíz tierno",
+      "1/2 taza de leche",
+      "2 cucharadas de azúcar",
+      "1 huevo",
+      "Sal",
+      "Queso llanero o de mano",
+      "Mantequilla"
+    ],
+    "preparacion": [
+      "Licúa el maíz con la leche, el azúcar, el huevo y una pizca de sal hasta tener una masa espesa.",
+      "Calienta un budare o sartén con un poco de mantequilla.",
+      "Vierte la masa formando una torta redonda y cocina hasta que burbujee.",
+      "Voltéala y dórala por el otro lado.",
+      "Pon queso encima, dóblala y sirve caliente."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Cachapas_from_Venezuela.jpg/960px-Cachapas_from_Venezuela.jpg",
+      "autor": "Wilfredo Rodríguez (Wilfredor)",
+      "licencia": "CC BY-SA 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cachapas_from_Venezuela.jpg"
+    }
+  },
+  {
+    "id": "cuy-asado",
+    "nombre": "Cuy asado",
+    "region": "Nariño",
+    "descripcion": "Cuy entero adobado y asado al carbón dándole vueltas hasta que la piel queda crocante. Plato de fiesta en Pasto y el altiplano nariñense.",
+    "ingredientes": [
+      "2 cuyes limpios y abiertos",
+      "Ajo, comino y sal",
+      "Cebolla larga",
+      "Achiote",
+      "Papas cocidas y ají de maní para acompañar"
+    ],
+    "preparacion": [
+      "Licúa ajo, cebolla larga, comino, achiote y sal, y adoba los cuyes por dentro y por fuera.",
+      "Déjalos marinar mínimo 4 horas o de un día para otro.",
+      "Atraviésalos con un chuzo y ásalos al carbón dándoles vueltas, entre 1 y 2 horas.",
+      "Unta achiote o aceite durante la asada para que la piel quede crocante.",
+      "Sirve con papas cocidas y ají de maní."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cuy_asado.jpg/960px-Cuy_asado.jpg",
+      "autor": "Pedro M. Martínez Corada",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cuy_asado.jpg"
+    }
+  },
+  {
+    "id": "hervido-pastuso",
+    "nombre": "Hervido pastuso",
+    "region": "Nariño",
+    "descripcion": "Bebida caliente de fruta (lulo, mora o maracuyá) con panela y canela, que se toma en las noches frías de Pasto, con o sin aguardiente.",
+    "ingredientes": [
+      "2 tazas de lulo, mora o maracuyá",
+      "1 panela",
+      "4 tazas de agua",
+      "Astillas de canela",
+      "Aguardiente al gusto (opcional)"
+    ],
+    "preparacion": [
+      "Licúa la fruta con un poco de agua y cuélala.",
+      "Hierve el agua con la panela y la canela hasta que la panela se disuelva.",
+      "Agrega el jugo de fruta y deja hervir unos minutos más.",
+      "Si quieres, agrega aguardiente al servir.",
+      "Tómalo bien caliente."
+    ],
+    "imagen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Hervidos_pastusos.jpg",
+      "autor": "UlrikeKochCab",
+      "licencia": "CC BY-SA 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Hervidos_pastusos.jpg"
+    }
   }
 ]
