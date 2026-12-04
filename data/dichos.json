@@ -141,5 +141,12 @@
   { "id": "mecato", "dicho": "Mecato", "significado": "Paquetes, dulces y antojos para comer entre comidas.", "ejemplo": "Llevemos mecato pa' la película.", "region": "Antioquia y Eje Cafetero (paisa)" },
   { "id": "que-jartera", "dicho": "¡Qué jartera!", "significado": "Qué aburrimiento o qué fastidio.", "ejemplo": "Otra reunión de dos horas, ¡qué jartera!", "region": "Antioquia y Eje Cafetero (paisa)" },
   { "id": "corotos", "dicho": "Corotos", "significado": "Las cosas o pertenencias de alguien.", "ejemplo": "Recoja sus corotos que ya nos vamos.", "region": "Antioquia y Eje Cafetero (paisa)" },
-  { "id": "embolatarse", "dicho": "Embolatarse", "significado": "Perderse, distraerse o enredarse con algo.", "ejemplo": "Me embolaté hablando y se me pasó el bus.", "region": "Antioquia y Eje Cafetero (paisa)" }
+  { "id": "embolatarse", "dicho": "Embolatarse", "significado": "Perderse, distraerse o enredarse con algo.", "ejemplo": "Me embolaté hablando y se me pasó el bus.", "region": "Antioquia y Eje Cafetero (paisa)" },
+  { "id": "tratar-de-usted", "dicho": "Tratar de usted", "significado": "En Santander se le dice usted a todo el mundo: a los hijos, a la pareja, a los amigos y hasta al perro.", "ejemplo": "Mijo, ¿usted ya almorzó? Venga, siéntese.", "region": "Santander (santandereano)" },
+  { "id": "joto", "dicho": "Joto", "significado": "Paquete, bulto o envoltorio.", "ejemplo": "Cargue ese joto que nos vamos pa'l pueblo.", "region": "Santander (santandereano)" },
+  { "id": "juepucha", "dicho": "¡Juepucha!", "significado": "Exclamación de sorpresa o rabia, una grosería suavizada.", "ejemplo": "¡Juepucha, mano, se me quedaron las llaves adentro!", "region": "Santander (santandereano)" },
+  { "id": "cali-es-cali", "dicho": "Cali es Cali, lo demás es loma", "significado": "Orgullo caleño: no hay otra ciudad como Cali.", "ejemplo": "Viví diez años en Bogotá, pero me devolví: Cali es Cali, lo demás es loma.", "region": "Valle del Cauca (valluno)" },
+  { "id": "vos", "dicho": "Vos", "significado": "En el Valle se trata de vos a los amigos y conocidos: vos sabés, vení, mirá.", "ejemplo": "Vení, ¿vos sabés dónde queda la Sexta?", "region": "Valle del Cauca (valluno)" },
+  { "id": "gallinacear", "dicho": "Gallinacear", "significado": "Coquetear con todas, echarle los perros a cualquiera.", "ejemplo": "Ese man se la pasa gallinaceando en la salsoteca.", "region": "Valle del Cauca (valluno)" },
+  { "id": "pana", "dicho": "Pana", "significado": "Amigo de confianza.", "ejemplo": "Él es mi pana desde el colegio.", "region": "Valle del Cauca (valluno)" }
 ]
