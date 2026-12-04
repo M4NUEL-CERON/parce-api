@@ -681,5 +681,194 @@
       "licencia": "CC BY 3.0",
       "fuente": "https://commons.wikimedia.org/wiki/File:Barranquilla_-_Sancocho_de_mondongo.jpg"
     }
+  },
+  {
+    "id": "carimanola",
+    "nombre": "Carimañola",
+    "region": "Costa Caribe",
+    "descripcion": "Torpedo de masa de yuca relleno de carne molida o queso, frito hasta quedar crocante. Infaltable en los desayunos costeños.",
+    "ingredientes": [
+      "1 kg de yuca",
+      "250 g de carne molida",
+      "Hogao: tomate, cebolla y ajo",
+      "Queso costeño (opcional)",
+      "Sal",
+      "Aceite para freír"
+    ],
+    "preparacion": [
+      "Cocina la yuca en agua con sal hasta que ablande, quítale la vena y muélela caliente hasta formar una masa.",
+      "Sofríe la carne molida con hogao y sal hasta que quede seca.",
+      "Toma porciones de masa, aplánalas, pon relleno en el centro y ciérralas en forma de torpedo.",
+      "Fríe en aceite caliente hasta que estén doradas.",
+      "Sirve con suero costeño o ají."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Barranquilla_-_Carima%C3%B1olas.jpg/960px-Barranquilla_-_Carima%C3%B1olas.jpg",
+      "autor": "Jdvillalobos",
+      "licencia": "CC BY 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Barranquilla_-_Carima%C3%B1olas.jpg"
+    }
+  },
+  {
+    "id": "champus",
+    "nombre": "Champús",
+    "region": "Valle del Cauca, Nariño y Tolima",
+    "descripcion": "Bebida espesa y fría de maíz, lulo, piña y panela, perfumada con clavo, canela y hojas de naranjo.",
+    "ingredientes": [
+      "500 g de maíz pelado (trillado)",
+      "6 lulos",
+      "1 piña pequeña",
+      "1 panela",
+      "Canela y clavos de olor",
+      "Hojas de naranjo agrio"
+    ],
+    "preparacion": [
+      "Remoja el maíz la noche anterior y cocínalo hasta que esté blando.",
+      "Haz un melado con la panela, la canela, los clavos y las hojas de naranjo.",
+      "Licúa los lulos con un poco de agua y cuélalos; pica la piña en cuadritos.",
+      "Mezcla el maíz, el melado frío, el lulo y la piña.",
+      "Refrigera y sirve bien frío con hielo."
+    ],
+    "imagen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Champ%C3%BAs_Titular.jpg",
+      "autor": "Orcates",
+      "licencia": "Dominio público",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Champ%C3%BAs_Titular.jpg"
+    }
+  },
+  {
+    "id": "cuchuco-de-trigo",
+    "nombre": "Cuchuco de trigo con espinazo",
+    "region": "Boyacá y Cundinamarca",
+    "descripcion": "Sopa espesa de trigo partido con espinazo de cerdo, papas, habas y arvejas. Comida de tierra fría para el almuerzo.",
+    "ingredientes": [
+      "250 g de cuchuco de trigo (trigo partido)",
+      "1 kg de espinazo de cerdo",
+      "500 g de papa pastusa",
+      "1 taza de habas",
+      "1 taza de arvejas",
+      "Repollo picado",
+      "Cebolla larga, ajo y cilantro"
+    ],
+    "preparacion": [
+      "Remoja el cuchuco unas horas y lávalo.",
+      "Cocina el espinazo con cebolla larga y ajo hasta que ablande.",
+      "Agrega el cuchuco y cocina a fuego medio revolviendo para que no se pegue.",
+      "Añade las papas, las habas, las arvejas y el repollo, y cocina hasta que todo esté blando.",
+      "Sirve con cilantro picado y ají."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Cuchuco_De_Trigo.JPG/960px-Cuchuco_De_Trigo.JPG",
+      "autor": "Pipesangar",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cuchuco_De_Trigo.JPG"
+    }
+  },
+  {
+    "id": "encocado",
+    "nombre": "Encocado de camarones",
+    "region": "Pacífico",
+    "descripcion": "Camarones o pescado cocinados en leche de coco con refrito de cebolla, ajo y pimentón. Sabor del Pacífico, de Tumaco a Buenaventura.",
+    "ingredientes": [
+      "500 g de camarones pelados",
+      "2 tazas de leche de coco",
+      "Cebolla, ajo y pimentón picados",
+      "Cilantro cimarrón (o cilantro)",
+      "Sal y comino",
+      "Arroz blanco y patacones para acompañar"
+    ],
+    "preparacion": [
+      "Haz un refrito de cebolla, ajo y pimentón en un poco de aceite.",
+      "Agrega la leche de coco y cocina a fuego bajo hasta que espese un poco.",
+      "Añade los camarones, sal y comino, y cocina 5 minutos sin pasarte para que no se endurezcan.",
+      "Termina con cilantro picado.",
+      "Sirve con arroz blanco y patacones."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Encocado_de_camarones.jpg/960px-Encocado_de_camarones.jpg",
+      "autor": "Paulakindsvater",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Encocado_de_camarones.jpg"
+    }
+  },
+  {
+    "id": "pandeyuca",
+    "nombre": "Pandeyuca",
+    "region": "Todo el país (sobre todo con café o avena)",
+    "descripcion": "Panecito de almidón de yuca y queso, crocante por fuera y elástico por dentro. Se come recién salido del horno.",
+    "ingredientes": [
+      "2 tazas de almidón de yuca",
+      "2 tazas de queso costeño o campesino rallado",
+      "1 huevo",
+      "1 cucharada de azúcar",
+      "Leche, la necesaria"
+    ],
+    "preparacion": [
+      "Mezcla el almidón, el queso y el azúcar.",
+      "Agrega el huevo y leche poco a poco hasta tener una masa suave que no se pegue.",
+      "Forma roscas o bolitas.",
+      "Hornea a 220 °C unos 15 minutos, hasta que doren.",
+      "Cómelos calientes."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Pandeyuca-colombiano.jpg/960px-Pandeyuca-colombiano.jpg",
+      "autor": "Ahoraes",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Pandeyuca-colombiano.jpg"
+    }
+  },
+  {
+    "id": "aborrajados",
+    "nombre": "Aborrajados",
+    "region": "Valle del Cauca",
+    "descripcion": "Tajadas de plátano maduro rellenas de queso (y a veces bocadillo), pasadas por un batido y fritas.",
+    "ingredientes": [
+      "3 plátanos bien maduros",
+      "250 g de queso blanco en tajadas",
+      "Bocadillo de guayaba (opcional)",
+      "1 taza de harina de trigo",
+      "1 huevo",
+      "Leche, azúcar y una pizca de sal",
+      "Aceite para freír"
+    ],
+    "preparacion": [
+      "Fríe los plátanos en tajadas gruesas a lo largo y aplánalas.",
+      "Pon queso (y bocadillo) entre dos tajadas.",
+      "Mezcla harina, huevo, leche, azúcar y sal hasta tener un batido espeso.",
+      "Pasa cada aborrajado por el batido.",
+      "Fríelos en aceite caliente hasta que doren."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Aborrajados_de_pl%C3%A1tano_maduro.jpg/960px-Aborrajados_de_pl%C3%A1tano_maduro.jpg",
+      "autor": "Ethnobotanical Historian",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Aborrajados_de_pl%C3%A1tano_maduro.jpg"
+    }
+  },
+  {
+    "id": "arepa-de-choclo",
+    "nombre": "Arepa de choclo",
+    "region": "Antioquia, Eje Cafetero y Cundinamarca",
+    "descripcion": "Arepa dulce de maíz tierno molido, dorada en la plancha y servida con quesito o queso derretido encima.",
+    "ingredientes": [
+      "4 tazas de granos de mazorca tierna (choclo)",
+      "2 cucharadas de mantequilla",
+      "2 cucharadas de azúcar",
+      "Sal",
+      "Quesito o queso campesino"
+    ],
+    "preparacion": [
+      "Muele o licúa los granos de choclo hasta tener una masa espesa.",
+      "Agrega la mantequilla derretida, el azúcar y una pizca de sal.",
+      "Pon porciones de masa en una plancha o sartén caliente con mantequilla.",
+      "Dóralas por ambos lados.",
+      "Sírvelas con quesito o queso derretido encima."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Arepa_de_chocolo.jpg/960px-Arepa_de_chocolo.jpg",
+      "autor": "Nelson Fernando Sotelo Castro",
+      "licencia": "CC BY 2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Arepa_de_chocolo.jpg"
+    }
   }
 ]
