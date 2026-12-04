@@ -90,7 +90,9 @@ export default function handler(req, res) {
       const texto = (x) => normalizar(campo === 'q' ? JSON.stringify(x) : String(x[campo] ?? ''));
       // ?q= busca en todo el item; cualquier otro parámetro filtra por ese campo (ej. ?region=tolima).
       // Si hay coincidencias exactas mandan: ?departamento=santander no trae Norte de Santander.
-      const exactos = campo === 'q' ? [] : resultado.filter((x) => texto(x) === v);
+      // "Valle del Cauca, Nariño y Tolima" cuenta como exacta para cada una de sus partes.
+      const partes = (t) => t.replace(/\(.*?\)/g, '').split(/,| y /).map((p) => p.trim());
+      const exactos = campo === 'q' ? [] : resultado.filter((x) => texto(x) === v || partes(texto(x)).includes(v));
       resultado = exactos.length ? exactos : resultado.filter((x) => texto(x).includes(v));
     }
 
