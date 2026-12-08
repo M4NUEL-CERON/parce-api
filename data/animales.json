@@ -1,0 +1,431 @@
+[
+  {
+    "id": "condor-andino",
+    "nombre": "Cóndor andino",
+    "nombre_cientifico": "Vultur gryphus",
+    "region": "Andes",
+    "estado": "Vulnerable (VU)",
+    "descripcion": "Ave nacional de Colombia, está en el escudo. Es de las aves voladoras más grandes del mundo: con las alas abiertas pasa de 3 metros.",
+    "habitat": [
+      "Páramos y montañas altas de los Andes",
+      "Cañones y riscos donde aprovecha las corrientes de aire para planear"
+    ],
+    "datos": [
+      "Come carroña: limpia el páramo de animales muertos.",
+      "Puede vivir más de 50 años.",
+      "En Colombia quedan pocos; desde 1989 se han liberado cóndores criados en zoológicos de Estados Unidos."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/AndeanCondorMale.jpg/960px-AndeanCondorMale.jpg",
+      "autor": "Greg Hume",
+      "licencia": "CC BY-SA 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:AndeanCondorMale.jpg"
+    }
+  },
+  {
+    "id": "oso-de-anteojos",
+    "nombre": "Oso de anteojos",
+    "nombre_cientifico": "Tremarctos ornatus",
+    "region": "Andes",
+    "estado": "Vulnerable (VU)",
+    "descripcion": "El único oso de Suramérica. Le dicen así por las manchas claras alrededor de los ojos, que son distintas en cada oso.",
+    "habitat": [
+      "Bosques de niebla y páramos andinos",
+      "Parques como Chingaza, Puracé y Las Orquídeas"
+    ],
+    "datos": [
+      "Come sobre todo plantas: bromelias, frailejones y frutos.",
+      "Trepa muy bien y arma plataformas en los árboles para comer y descansar.",
+      "Riega semillas por donde pasa, así ayuda a mantener el bosque."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tremarctos_ornatus_in_Jardim_Zool%C3%B3gico_de_Curitiba.jpg/960px-Tremarctos_ornatus_in_Jardim_Zool%C3%B3gico_de_Curitiba.jpg",
+      "autor": "Wilfredo Rodríguez (Wilfredor)",
+      "licencia": "CC0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Tremarctos_ornatus_in_Jardim_Zool%C3%B3gico_de_Curitiba.jpg"
+    }
+  },
+  {
+    "id": "jaguar",
+    "nombre": "Jaguar",
+    "nombre_cientifico": "Panthera onca",
+    "region": "Amazonía, Orinoquía y Pacífico",
+    "estado": "Casi amenazado (NT)",
+    "descripcion": "El felino más grande de América y el tercero del mundo, después del tigre y el león.",
+    "habitat": [
+      "Selvas de la Amazonía y el Pacífico",
+      "Bosques de galería de los Llanos",
+      "Bosques del Caribe y el Magdalena Medio"
+    ],
+    "datos": [
+      "Nada muy bien y caza babillas, chigüiros y peces.",
+      "Cada jaguar tiene un patrón de manchas único, como una huella digital.",
+      "Para muchos pueblos indígenas es un animal sagrado."
+    ],
+    "imagen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Standing_jaguar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "autor": "USFWS",
+      "licencia": "Public domain",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg"
+    }
+  },
+  {
+    "id": "chiguiro",
+    "nombre": "Chigüiro",
+    "nombre_cientifico": "Hydrochoerus hydrochaeris",
+    "region": "Meta, Casanare y Arauca",
+    "estado": "Preocupación menor (LC)",
+    "descripcion": "El roedor más grande del mundo: puede pesar más de 60 kilos. Es el vecino de todos en los Llanos.",
+    "habitat": [
+      "Sabanas inundables, esteros y caños de los Llanos Orientales"
+    ],
+    "datos": [
+      "Tiene membranas entre los dedos y nada muy bien.",
+      "Se esconde bajo el agua varios minutos cuando lo asustan.",
+      "Es tan tranquilo que las aves se le paran encima."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Capybaracropped.jpg/960px-Capybaracropped.jpg",
+      "autor": "Giles Laurent",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Capybaracropped.jpg"
+    }
+  },
+  {
+    "id": "delfin-rosado",
+    "nombre": "Delfín rosado",
+    "nombre_cientifico": "Inia geoffrensis",
+    "region": "Amazonas y Orinoquía",
+    "estado": "En peligro (EN)",
+    "descripcion": "Delfín de río que se vuelve más rosado con la edad. Según la leyenda amazónica, de noche se convierte en un hombre que enamora a las mujeres.",
+    "habitat": [
+      "Ríos Amazonas, Putumayo y Caquetá, y la cuenca del Orinoco",
+      "Selvas inundadas en temporada de lluvias"
+    ],
+    "datos": [
+      "Es el delfín de río más grande del mundo.",
+      "Las vértebras del cuello no las tiene soldadas: puede girar la cabeza.",
+      "Se ve fácil en Puerto Nariño y los lagos de Tarapoto."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Amazonas-Flussdelfin_Orinoko3.jpg/960px-Amazonas-Flussdelfin_Orinoko3.jpg",
+      "autor": "Oceancetaceen",
+      "licencia": "CC BY-SA 2.0 de",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Amazonas-Flussdelfin_Orinoko3.jpg"
+    }
+  },
+  {
+    "id": "titi-cabeciblanco",
+    "nombre": "Tití cabeciblanco",
+    "nombre_cientifico": "Saguinus oedipus",
+    "region": "Costa Caribe",
+    "estado": "En peligro crítico (CR)",
+    "descripcion": "Mono chiquitico con un copete blanco que parece peinado de rockero. Solo vive en Colombia.",
+    "habitat": [
+      "Bosques del Caribe colombiano",
+      "Córdoba, Sucre, Bolívar, Atlántico y el norte de Antioquia"
+    ],
+    "datos": [
+      "Pesa menos de medio kilo.",
+      "Vive en familia y entre todos cargan a las crías.",
+      "Lo amenazan la tala del bosque y el tráfico de mascotas."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/1_cotton_top_tamarin.jpg/960px-1_cotton_top_tamarin.jpg",
+      "autor": "Chensiyuan",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:1_cotton_top_tamarin.jpg"
+    }
+  },
+  {
+    "id": "rana-dorada",
+    "nombre": "Rana dorada",
+    "nombre_cientifico": "Phyllobates terribilis",
+    "region": "Cauca (costa pacífica)",
+    "estado": "En peligro (EN)",
+    "descripcion": "Rana amarilla de unos 5 cm y uno de los animales más venenosos del planeta. Solo vive en Colombia.",
+    "habitat": [
+      "Selva húmeda de la costa pacífica del Cauca"
+    ],
+    "datos": [
+      "El veneno lo tiene en la piel, y el de una sola rana alcanza para matar a varias personas.",
+      "Los emberá untaban con él los dardos de sus cerbatanas.",
+      "En cautiverio pierde el veneno, porque lo saca de lo que come en la selva."
+    ],
+    "imagen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Schrecklicherpfeilgiftfrosch-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "autor": "Wilfried Berns",
+      "licencia": "CC BY-SA 2.0 de",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Schrecklicherpfeilgiftfrosch-01.jpg"
+    }
+  },
+  {
+    "id": "ballena-jorobada",
+    "nombre": "Ballena jorobada",
+    "nombre_cientifico": "Megaptera novaeangliae",
+    "region": "Pacífico",
+    "estado": "Preocupación menor (LC)",
+    "descripcion": "Cada año viaja desde la Antártida hasta las aguas tibias del Pacífico colombiano para tener sus crías.",
+    "habitat": [
+      "Bahía Solano, Nuquí, Bahía Málaga y la isla Gorgona, de julio a octubre"
+    ],
+    "datos": [
+      "Puede medir 16 metros y pesar más de 30 toneladas.",
+      "Viaja más de 8.000 km desde la Antártida.",
+      "Los machos cantan canciones largas que cambian con los años."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Humpback_whale_breaching_off_Cabo_San_Lucas.jpg/960px-Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
+      "autor": "Juan Cruzado Cortés",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg"
+    }
+  },
+  {
+    "id": "danta-de-montana",
+    "nombre": "Danta de montaña",
+    "nombre_cientifico": "Tapirus pinchaque",
+    "region": "Andes",
+    "estado": "En peligro (EN)",
+    "descripcion": "Danta de pelo largo y lanudo, hecha para el frío del páramo. Es la más pequeña de las dantas.",
+    "habitat": [
+      "Páramos y bosques andinos de las cordilleras Central y Oriental"
+    ],
+    "datos": [
+      "Es pariente lejana del caballo y del rinoceronte.",
+      "Le dicen la jardinera del bosque porque riega semillas con su estiércol.",
+      "Usa su trompa corta para arrancar hojas y oler."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tapirus_pinchaque_portrait.jpg/960px-Tapirus_pinchaque_portrait.jpg",
+      "autor": "David Sifry",
+      "licencia": "CC BY 2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Tapirus_pinchaque_portrait.jpg"
+    }
+  },
+  {
+    "id": "guacamaya-bandera",
+    "nombre": "Guacamaya bandera",
+    "nombre_cientifico": "Ara macao",
+    "region": "Amazonía y Orinoquía",
+    "estado": "Preocupación menor (LC)",
+    "descripcion": "Roja, amarilla y azul, como la bandera. Una de las aves más vistosas de la selva.",
+    "habitat": [
+      "Selvas de la Amazonía y la Orinoquía",
+      "Orillas de ríos con árboles altos"
+    ],
+    "datos": [
+      "Puede vivir más de 40 años.",
+      "Forma pareja para toda la vida.",
+      "Come arcilla de las orillas de los ríos para neutralizar toxinas de las semillas."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg/960px-Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg",
+      "autor": "Charles J. Sharp",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg"
+    }
+  },
+  {
+    "id": "caiman-del-orinoco",
+    "nombre": "Caimán llanero",
+    "nombre_cientifico": "Crocodylus intermedius",
+    "region": "Meta, Casanare y Arauca",
+    "estado": "En peligro crítico (CR)",
+    "descripcion": "El cocodrilo más grande de América: los machos pasaban de 5 metros. Casi desaparece por la cacería de su piel en el siglo XX.",
+    "habitat": [
+      "Ríos de los Llanos, en la cuenca del Orinoco"
+    ],
+    "datos": [
+      "Es uno de los reptiles más amenazados del planeta.",
+      "En la Estación Roberto Franco, en Villavicencio, crían caimanes para devolverlos a los ríos.",
+      "Las hembras entierran los huevos en playas de arena en la época seca."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Orinoco_Crocodile.jpg/960px-Orinoco_Crocodile.jpg",
+      "autor": "Chrislorenz9",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Orinoco_Crocodile.jpg"
+    }
+  },
+  {
+    "id": "tortuga-carey",
+    "nombre": "Tortuga carey",
+    "nombre_cientifico": "Eretmochelys imbricata",
+    "region": "Costa Caribe y San Andrés",
+    "estado": "En peligro crítico (CR)",
+    "descripcion": "Tortuga marina de caparazón con placas de colores. Las usaban para hacer peinetas y joyas, y eso casi la acaba.",
+    "habitat": [
+      "Arrecifes de coral del Caribe colombiano, sobre todo en San Andrés y Providencia"
+    ],
+    "datos": [
+      "Come sobre todo esponjas de mar.",
+      "Tiene el pico en forma de gancho, como un ave.",
+      "Comprar objetos de carey es ilegal en Colombia."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/960px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
+      "autor": "Thierry Caro",
+      "licencia": "CC BY-SA 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Eretmochelys-imbricata-K%C3%A9lonia-2.JPG"
+    }
+  },
+  {
+    "id": "paujil-de-pico-azul",
+    "nombre": "Paujil de pico azul",
+    "nombre_cientifico": "Crax alberti",
+    "region": "Antioquia, Santander y Bolívar",
+    "estado": "En peligro crítico (CR)",
+    "descripcion": "Ave grande y negra con el pico azul. Solo vive en Colombia y es una de las aves más amenazadas del país.",
+    "habitat": [
+      "Bosques húmedos de tierra baja en el valle del Magdalena",
+      "La reserva El Paujil, en la serranía de las Quinchas, se creó para protegerlo"
+    ],
+    "datos": [
+      "Pasa casi todo el día en el suelo buscando frutos.",
+      "Es tímido y muy difícil de ver.",
+      "Lo amenaza la tala de los bosques para potreros."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Crax_alberti_183179794.jpg/960px-Crax_alberti_183179794.jpg",
+      "autor": "desertnaturalist",
+      "licencia": "CC BY 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Crax_alberti_183179794.jpg"
+    }
+  },
+  {
+    "id": "mono-aullador",
+    "nombre": "Mono aullador",
+    "nombre_cientifico": "Alouatta seniculus",
+    "region": "Amazonía, Orinoquía y Andes",
+    "estado": "Preocupación menor (LC)",
+    "descripcion": "Mono rojizo famoso por su grito, que se oye a kilómetros. Le dicen mono cotudo.",
+    "habitat": [
+      "Selvas y bosques de casi todo el país, desde el nivel del mar hasta las montañas"
+    ],
+    "datos": [
+      "Aúlla al amanecer para avisar a otros grupos dónde está su territorio.",
+      "Usa la cola como una mano más para colgarse.",
+      "Come hojas y pasa buena parte del día descansando."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Alouatta_seniculus_Sorocaba.JPG/960px-Alouatta_seniculus_Sorocaba.JPG",
+      "autor": "Miguelrangeljr",
+      "licencia": "CC BY-SA 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Alouatta_seniculus_Sorocaba.JPG"
+    }
+  },
+  {
+    "id": "perezoso",
+    "nombre": "Perezoso de tres dedos",
+    "nombre_cientifico": "Bradypus variegatus",
+    "region": "Todo el país (tierra caliente)",
+    "estado": "Preocupación menor (LC)",
+    "descripcion": "Se mueve tan despacio que en el pelo le crecen algas, y eso lo camufla entre las hojas.",
+    "habitat": [
+      "Bosques de tierra caliente de casi todo el país",
+      "Se ve hasta en parques de ciudades como Montería"
+    ],
+    "datos": [
+      "Baja del árbol más o menos una vez por semana, solo para ir al baño.",
+      "Puede girar la cabeza casi 270 grados.",
+      "En tierra casi no camina, pero nada bien."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bicho-pregui%C3%A7a_3.jpg/960px-Bicho-pregui%C3%A7a_3.jpg",
+      "autor": "Daniella Maraschiello",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Bicho-pregui%C3%A7a_3.jpg"
+    }
+  },
+  {
+    "id": "gallito-de-roca",
+    "nombre": "Gallito de roca",
+    "nombre_cientifico": "Rupicola peruvianus",
+    "region": "Andes",
+    "estado": "Preocupación menor (LC)",
+    "descripcion": "Ave naranja intenso con un copete que le tapa el pico. Los machos bailan en grupo para conquistar a las hembras.",
+    "habitat": [
+      "Quebradas y cañones con bosque de niebla en los Andes",
+      "Muy visto en Jardín, Antioquia"
+    ],
+    "datos": [
+      "Las hembras son de color café, mucho menos llamativas.",
+      "Pegan el nido de barro a las rocas, de ahí el nombre.",
+      "Comen frutos y riegan las semillas por el bosque."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Andean_cock-of-the-rock_%28Rupicola_peruvianus_sanguinolentus%29_male_Antioquia.jpg/960px-Andean_cock-of-the-rock_%28Rupicola_peruvianus_sanguinolentus%29_male_Antioquia.jpg",
+      "autor": "Charles J. Sharp",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Andean_cock-of-the-rock_(Rupicola_peruvianus_sanguinolentus)_male_Antioquia.jpg"
+    }
+  },
+  {
+    "id": "manati",
+    "nombre": "Manatí",
+    "nombre_cientifico": "Trichechus manatus",
+    "region": "Costa Caribe",
+    "estado": "Vulnerable (VU)",
+    "descripcion": "Mamífero acuático grande y lento que solo come plantas. Le dicen vaca marina.",
+    "habitat": [
+      "Ciénagas, caños y ríos como el Magdalena, el Sinú y el Atrato"
+    ],
+    "datos": [
+      "Puede pesar más de 500 kilos.",
+      "Come decenas de kilos de plantas acuáticas al día.",
+      "Se cree que los marineros lo confundían con sirenas."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Manatee_with_calf.PD_-_colour_corrected.jpg/960px-Manatee_with_calf.PD_-_colour_corrected.jpg",
+      "autor": "Galen Rathbun",
+      "licencia": "Public domain",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Manatee_with_calf.PD_-_colour_corrected.jpg"
+    }
+  },
+  {
+    "id": "oso-palmero",
+    "nombre": "Oso palmero",
+    "nombre_cientifico": "Myrmecophaga tridactyla",
+    "region": "Meta, Casanare, Arauca y Vichada",
+    "estado": "Vulnerable (VU)",
+    "descripcion": "Oso hormiguero gigante con cola de bandera. Se come miles de hormigas y termitas al día con una lengua de 60 cm.",
+    "habitat": [
+      "Sabanas y bosques de galería de los Llanos"
+    ],
+    "datos": [
+      "No tiene dientes.",
+      "Camina sobre los nudillos para cuidar sus garras.",
+      "Con esas garras se defiende hasta de un jaguar."
+    ],
+    "imagen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Myresluger2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "autor": "Malene Thyssen",
+      "licencia": "CC BY-SA 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Myresluger2.jpg"
+    }
+  },
+  {
+    "id": "tiburon-martillo",
+    "nombre": "Tiburón martillo",
+    "nombre_cientifico": "Sphyrna lewini",
+    "region": "Pacífico (isla de Malpelo)",
+    "estado": "En peligro crítico (CR)",
+    "descripcion": "Tiburón con la cabeza en forma de martillo. En Malpelo se juntan cardúmenes de cientos.",
+    "habitat": [
+      "Santuario de Fauna y Flora Malpelo",
+      "Aguas de la isla Gorgona"
+    ],
+    "datos": [
+      "La forma de la cabeza le ayuda a ver mejor y a detectar presas.",
+      "No ataca a los buzos: Malpelo es un destino de buceo famoso.",
+      "Está en peligro por la pesca para quitarle las aletas."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg/960px-Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg",
+      "autor": "Kris-Mikael Krister",
+      "licencia": "CC BY 2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_shark_(Sphyrna_lewini)_Costa_Rica_(cropped).jpg"
+    }
+  }
+]

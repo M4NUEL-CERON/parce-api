@@ -1,6 +1,6 @@
 # Parce API 🇨🇴
 
-API pública y gratis de dichos, platos típicos y geografía de Colombia (departamentos, municipios y ríos), con un mapa 3D en la página. Sin llave, sin registro y con CORS abierto.
+API pública y gratis de dichos, platos típicos, animales y geografía de Colombia (departamentos, municipios y ríos), con un mapa 3D en la página. Sin llave, sin registro y con CORS abierto.
 
 **[Sitio en vivo](https://parce-api.vercel.app)** · **[Probar la API](https://parce-api.vercel.app/api/dichos/hoy)**
 
@@ -12,7 +12,7 @@ API pública y gratis de dichos, platos típicos y geografía de Colombia (depar
 
 <p align="center"><img src="docs/screenshots/mobile.jpg" width="320" alt="La portada en un celular: el título, los botones y la tarjeta del dicho del día en una sola columna" /></p>
 
-Las fotos de los platos son de Wikimedia Commons; cada plato trae su autor y licencia en `imagen`.
+Las fotos de los platos y los animales son de Wikimedia Commons; cada uno trae su autor y licencia en `imagen`.
 
 ## Endpoints
 
@@ -26,6 +26,7 @@ Las fotos de los platos son de Wikimedia Commons; cada plato trae su autor y lic
 | `GET /api/platos` | Platos típicos con foto, ingredientes y preparación (también `/hoy`, `/random`, `/:id` y `?q=`) |
 | `GET /api/departamentos` | Los 32 departamentos y Bogotá D.C.: código DANE, capital, región, población 2026, superficie, número de municipios y ríos |
 | `GET /api/municipios` | Los 1.122 municipios y áreas no municipalizadas de la DIVIPOLA, con coordenadas y población 2026. El `id` es el código DANE: `/api/municipios/05001` |
+| `GET /api/animales` | Animales emblemáticos con foto, nombre científico, estado de conservación (UICN), dónde viven y datos curiosos. Ej. `/api/animales?estado=peligro` |
 | `GET /api/rios` | Ríos principales: longitud, desembocadura, vertiente y departamentos que cruzan |
 | `GET /api/municipios?cerca=lat,lon` | Ordena del más cercano al más lejano y agrega `distancia_km`. Con `&limit=1`, el municipio donde está: `/api/municipios?cerca=4.61,-74.08&limit=1` |
 | `GET /api/<recurso>?limit=10&offset=20` | Pagina cualquier lista. El header `X-Total-Count` dice cuántos hay en total |

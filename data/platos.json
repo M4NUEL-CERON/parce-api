@@ -1086,5 +1086,109 @@
       "licencia": "CC BY-SA 4.0",
       "fuente": "https://commons.wikimedia.org/wiki/File:Arroz_con_camarones-Palomino.jpg"
     }
+  },
+  {
+    "id": "bocadillo-veleno",
+    "nombre": "Bocadillo veleño",
+    "region": "Santander",
+    "descripcion": "Dulce de guayaba y panela envuelto en hoja de bijao, de Vélez, Santander. Con queso fresco se llama \"Romeo y Julieta\".",
+    "ingredientes": [
+      "1 kg de guayaba roja madura",
+      "500 g de panela o azúcar",
+      "Hojas de bijao para envolver"
+    ],
+    "preparacion": [
+      "Lava las guayabas, pártelas y cocínalas en poca agua hasta que ablanden.",
+      "Lícualas y cuela la pulpa para quitar las semillas.",
+      "Cocina la pulpa con la panela a fuego medio, revolviendo sin parar con cuchara de palo, hasta que se despegue del fondo (más o menos una hora).",
+      "Vierte en un molde, deja enfriar y cuajar.",
+      "Corta en barritas y envuélvelas en hoja de bijao."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bocadillo.jpg/960px-Bocadillo.jpg",
+      "autor": "Trotskij",
+      "licencia": "CC BY-SA 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Bocadillo.jpg"
+    }
+  },
+  {
+    "id": "bollo-de-mazorca",
+    "nombre": "Bollo de mazorca",
+    "region": "Costa Caribe",
+    "descripcion": "Masa de maíz tierno molido, envuelta en la misma hoja de la mazorca y cocida en agua. Se come al desayuno con queso costeño y suero.",
+    "ingredientes": [
+      "8 mazorcas tiernas",
+      "Sal o azúcar al gusto",
+      "Mantequilla (opcional)",
+      "Las hojas de las mismas mazorcas",
+      "Queso costeño y suero para acompañar"
+    ],
+    "preparacion": [
+      "Quita las hojas a las mazorcas con cuidado y guárdalas.",
+      "Desgrana las mazorcas y muele los granos hasta tener una masa espesa.",
+      "Sazona con sal o un poco de azúcar, y la mantequilla si quieres.",
+      "Pon porciones de masa en las hojas, envuelve y amarra.",
+      "Cocina en agua hirviendo unos 40 minutos.",
+      "Sirve caliente con queso costeño rallado y suero."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bollo_de_mazorca.jpg/960px-Bollo_de_mazorca.jpg",
+      "autor": "Jdvillalobos",
+      "licencia": "CC BY 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Bollo_de_mazorca.jpg"
+    }
+  },
+  {
+    "id": "salpicon",
+    "nombre": "Salpicón de frutas",
+    "region": "Todo el país",
+    "descripcion": "Frutas picadas en jugo de sandía o gaseosa roja, bien frío. El refresco de la tarde en tiendas y parques de todo el país.",
+    "ingredientes": [
+      "1/4 de sandía",
+      "1 papaya pequeña",
+      "2 bananos",
+      "1 mango",
+      "Piña y fresas al gusto",
+      "1 gaseosa roja o jugo de naranja",
+      "Hielo"
+    ],
+    "preparacion": [
+      "Licúa parte de la sandía y cuélala: ese es el jugo base.",
+      "Pica el resto de las frutas en cuadritos pequeños.",
+      "Mezcla las frutas con el jugo de sandía y la gaseosa o el jugo de naranja.",
+      "Agrega hielo y sirve en vaso grande con cuchara.",
+      "Encima puedes ponerle helado o crema de leche."
+    ],
+    "imagen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Salpic%C3%B3n_de_frutas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "autor": "Juan Gonzalo Angel (CocinaTV)",
+      "licencia": "CC BY 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Salpic%C3%B3n_de_frutas.jpg"
+    }
+  },
+  {
+    "id": "casabe",
+    "nombre": "Casabe",
+    "region": "Amazonas, Guainía y Vaupés",
+    "descripcion": "Torta delgada y seca de yuca brava rallada, herencia de los pueblos indígenas de la Amazonía. Se guarda por semanas y acompaña el pescado y el ají.",
+    "ingredientes": [
+      "Yuca brava (o yuca dulce)",
+      "Agua",
+      "Un sebucán o un trapo para exprimir"
+    ],
+    "preparacion": [
+      "Pela y ralla la yuca.",
+      "Exprime la masa en el sebucán hasta sacarle todo el jugo (el de la yuca brava es venenoso crudo).",
+      "Cierne la masa seca para que quede como harina gruesa.",
+      "Extiéndela en una capa delgada sobre un budare o sartén caliente, sin aceite.",
+      "Voltéala cuando cuaje y deja que se tueste por ambos lados.",
+      "Sécala al sol para que dure."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Secando_casabe.JPG/960px-Secando_casabe.JPG",
+      "autor": "Jaimeluisgg",
+      "licencia": "CC0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Secando_casabe.JPG"
+    }
   }
 ]

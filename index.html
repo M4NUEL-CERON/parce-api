@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Parce API · Dichos, platos y mapa de Colombia</title>
-  <meta name="description" content="API pública y gratis de dichos, platos típicos y geografía de Colombia: departamentos, municipios y ríos, con un mapa 3D.">
+  <meta name="description" content="API pública y gratis de dichos, platos típicos, animales y geografía de Colombia: departamentos, municipios y ríos, con un mapa 3D.">
   <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }</script>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦜</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -100,6 +100,8 @@
     .receta img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 3px solid var(--fg); }
     .receta .cuerpo { padding: 24px 28px 28px; }
     .receta h3 { font-size: clamp(1.8rem, 4vw, 2.4rem); margin: 10px 0 8px; line-height: 1.05; }
+    .receta .cientifico { margin: -4px 0 12px; color: var(--muted); }
+    .receta .cientifico i { margin-right: 8px; }
     .receta .desc { color: var(--muted); margin: 0 0 24px; }
     .columnas { display: grid; grid-template-columns: 1fr 1.4fr; gap: 28px; }
     .columnas h4 { margin: 0 0 8px; font-size: 1.1rem; }
@@ -211,7 +213,7 @@
   <div class="wrap">
     <nav>
       <span>🦜 Parce API</span>
-      <span class="links"><a href="#dichos">Dichos</a><a href="#quiz">Quiz</a><a href="#platos">Platos</a><a href="#mapa">Mapa</a><a href="#devs">Para devs</a><a href="https://github.com/M4NUEL-CERON/parce-api">GitHub</a></span>
+      <span class="links"><a href="#dichos">Dichos</a><a href="#quiz">Quiz</a><a href="#platos">Platos</a><a href="#animales">Animales</a><a href="#mapa">Mapa</a><a href="#devs">Para devs</a><a href="https://github.com/M4NUEL-CERON/parce-api">GitHub</a></span>
     </nav>
 
     <header class="hero">
@@ -283,6 +285,12 @@
       <div class="platos" id="platos-grid"></div>
     </section>
 
+    <section id="animales">
+      <h2>Animales de Colombia 🐆</h2>
+      <p class="sub">Colombia es de los países con más especies del mundo. Toque uno para ver dónde vive y unos datos curiosos.</p>
+      <div class="platos" id="animales-grid"></div>
+    </section>
+
     <dialog class="receta" id="receta" aria-labelledby="receta-nombre">
       <div>
         <div class="foto"></div>
@@ -290,10 +298,11 @@
         <div class="cuerpo">
           <span class="region"></span>
           <h3 id="receta-nombre"></h3>
+          <p class="cientifico" hidden></p>
           <p class="desc"></p>
           <div class="columnas">
-            <div><h4>Ingredientes</h4><ul></ul></div>
-            <div><h4>Preparación</h4><ol></ol></div>
+            <div><h4></h4><ul></ul></div>
+            <div><h4></h4><ol></ol></div>
           </div>
           <p class="credito"></p>
         </div>
@@ -404,7 +413,7 @@
     const endpoints = [
       ['/api', 'recursos'], ['/api/dichos/hoy', 'del día'], ['/api/dichos/random', 'al azar'],
       ['/api/dichos?q=plata', 'buscar'], ['/api/dichos/no-dar-papaya', 'por id'],
-      ['/api/platos/hoy', 'plato del día'], ['/api/platos?region=tolima', 'por región'], ['/api/platos/ajiaco', 'receta'],
+      ['/api/platos/hoy', 'plato del día'], ['/api/platos?region=tolima', 'por región'], ['/api/platos/ajiaco', 'receta'], ['/api/animales?estado=peligro', 'animales en peligro'],
       ['/api/departamentos/antioquia', 'departamento'], ['/api/municipios?departamento=quindio', 'municipios'], ['/api/rios/magdalena', 'río'],
       ['/api/municipios?cerca=6.25,-75.57&limit=3', 'más cercanos'], ['/api/municipios?limit=5&offset=100', 'paginado'],
     ];
@@ -446,32 +455,42 @@
     $('siguiente').onclick = pregunta;
 
     const llenar = (el, items) => el.replaceChildren(...items.map((t) => Object.assign(document.createElement('li'), { textContent: t })));
-    function abrirPlato(p) {
+    // La misma ventana sirve para platos (receta) y animales (dónde vive y datos)
+    function abrir(x, [t1, l1], [t2, l2]) {
       const d = $('receta');
-      d.querySelector('.foto').replaceChildren(Object.assign(new Image(), { src: p.imagen.url, alt: p.nombre }));
-      d.querySelector('.region').textContent = p.region;
-      d.querySelector('h3').textContent = p.nombre;
-      d.querySelector('.desc').textContent = p.descripcion;
-      llenar(d.querySelector('ul'), p.ingredientes);
-      llenar(d.querySelector('ol'), p.preparacion);
-      const a = Object.assign(document.createElement('a'), { href: p.imagen.fuente, target: '_blank', rel: 'noopener', textContent: 'Wikimedia Commons' });
-      d.querySelector('.credito').replaceChildren(`Foto: ${p.imagen.autor} · ${p.imagen.licencia} · `, a);
+      d.querySelector('.foto').replaceChildren(Object.assign(new Image(), { src: x.imagen.url, alt: x.nombre }));
+      d.querySelector('.region').textContent = x.region;
+      d.querySelector('h3').textContent = x.nombre;
+      const c = d.querySelector('.cientifico');
+      c.hidden = !x.nombre_cientifico;
+      c.replaceChildren(Object.assign(document.createElement('i'), { textContent: x.nombre_cientifico ?? '' }), x.estado ?? '');
+      d.querySelector('.desc').textContent = x.descripcion;
+      const [h1, h2] = d.querySelectorAll('.columnas h4');
+      h1.textContent = t1; h2.textContent = t2;
+      llenar(d.querySelector('ul'), l1);
+      llenar(d.querySelector('ol'), l2);
+      const a = Object.assign(document.createElement('a'), { href: x.imagen.fuente, target: '_blank', rel: 'noopener', textContent: 'Wikimedia Commons' });
+      d.querySelector('.credito').replaceChildren(`Foto: ${x.imagen.autor} · ${x.imagen.licencia} · `, a);
       d.showModal();
     }
+    const abrirPlato = (p) => abrir(p, ['Ingredientes', p.ingredientes], ['Preparación', p.preparacion]);
+    const abrirAnimal = (a) => abrir(a, ['Dónde vive', a.habitat], ['Datos curiosos', a.datos]);
     $('cerrar').onclick = () => $('receta').close();
     $('receta').onclick = (e) => { if (e.target === $('receta')) $('receta').close(); }; // clic en el fondo cierra
-    fetch('/api/platos').then((r) => r.json()).then((platos) => {
-      $('platos-grid').replaceChildren(...platos.map((p) => {
+    const tarjetas = (recurso, abrirUno, error) => fetch('/api/' + recurso).then((r) => r.json()).then((lista) => {
+      $(recurso + '-grid').replaceChildren(...lista.map((p) => {
         const b = document.createElement('button');
         b.className = 'plato';
         b.innerHTML = '<img loading="lazy"><div class="info"><span class="region"></span><strong></strong></div>';
         Object.assign(b.querySelector('img'), { src: p.imagen.url, alt: p.nombre });
         b.querySelector('.region').textContent = p.region;
         b.querySelector('strong').textContent = p.nombre;
-        b.onclick = () => abrirPlato(p);
+        b.onclick = () => abrirUno(p);
         return b;
       }));
-    }).catch(() => { $('platos-grid').innerHTML = '<p class="vacio">Uy, los platos no cargaron.</p>'; });
+    }).catch(() => { $(recurso + '-grid').innerHTML = `<p class="vacio">${error}</p>`; });
+    tarjetas('platos', abrirPlato, 'Uy, los platos no cargaron.');
+    tarjetas('animales', abrirAnimal, 'Uy, los animales no cargaron.');
     $('endpoints').replaceChildren(...endpoints.map(([ruta, nota]) => {
       const li = document.createElement('li'), b = document.createElement('button');
       b.innerHTML = '<span class="metodo">GET</span><span></span><small></small>';

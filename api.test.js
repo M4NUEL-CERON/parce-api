@@ -24,6 +24,11 @@ test('filtra por campo', () => {
   assert.deepEqual(llamar('/api/dichos?region=antioquia').body.map((d) => d.id), ['hagale-pues', 'ave-maria-pues', 'que-mas-pues', 'que-charro', 'pispo', 'parce', 'cucho', 'montanero', 'embejucarse', 'mecato', 'que-jartera', 'corotos', 'embolatarse']);
 });
 test('cada dicho tiene región', () => assert.ok(llamar('/api/dichos').body.every((d) => d.region)));
+test('animales: foto con licencia, estado UICN y filtro por estado', () => {
+  const animales = llamar('/api/animales').body;
+  assert.ok(animales.every((a) => a.imagen.url && a.imagen.licencia && /\((LC|NT|VU|EN|CR)\)$/.test(a.estado) && a.habitat.length && a.datos.length));
+  assert.ok(llamar('/api/animales?estado=peligro').body.every((a) => /\((EN|CR)\)$/.test(a.estado)));
+});
 test('coincidencia exacta manda sobre la parcial', () => {
   const santander = llamar('/api/municipios?departamento=santander').body;
   assert.equal(santander.length, 87);
