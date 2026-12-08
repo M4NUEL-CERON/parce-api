@@ -976,5 +976,115 @@
       "licencia": "CC BY-SA 3.0",
       "fuente": "https://commons.wikimedia.org/wiki/File:Hervidos_pastusos.jpg"
     }
+  },
+  {
+    "id": "empanadas-de-pipian",
+    "nombre": "Empanadas de pipián",
+    "region": "Cauca",
+    "descripcion": "Empanaditas de masa de maíz rellenas de pipián (papa colorada con maní y hogao), fritas y servidas con ají de maní. Infaltables en Popayán, sobre todo en Semana Santa.",
+    "ingredientes": [
+      "2 tazas de masa de maíz amarillo",
+      "500 g de papa colorada",
+      "1/2 taza de maní tostado y molido",
+      "Cebolla larga y tomate para el hogao",
+      "Achiote",
+      "Aceite para freír",
+      "Ají de maní para acompañar"
+    ],
+    "preparacion": [
+      "Cocina las papas, pélalas y pícalas en cuadritos.",
+      "Haz un hogao con cebolla, tomate y achiote, y mézclalo con la papa y el maní molido: eso es el pipián.",
+      "Amasa la masa de maíz con un poco de achiote y sal, y estírala bien delgada.",
+      "Pon una cucharadita de pipián, dobla en media luna y sella los bordes.",
+      "Fríe en aceite caliente hasta que queden doradas y crocantes.",
+      "Sirve con ají de maní."
+    ],
+    "imagen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Las_originales_empanadas_de_pipian_tra%C3%ADdas_de_La_Fresa_de_Popay%C3%A1n._popayan_empanadas_pipian_mani.jpg",
+      "autor": "FabianOrtiz",
+      "licencia": "CC BY 2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Las_originales_empanadas_de_pipian_tra%C3%ADdas_de_La_Fresa_de_Popay%C3%A1n._popayan_empanadas_pipian_mani.jpg"
+    }
+  },
+  {
+    "id": "achiras",
+    "nombre": "Achiras",
+    "region": "Huila",
+    "descripcion": "Bizcochitos crocantes hechos con almidón de achira y queso, que se deshacen en la boca. Se venden en la carretera por todo el Huila y se comen con tinto.",
+    "ingredientes": [
+      "500 g de almidón de achira",
+      "250 g de cuajada o queso costeño rallado",
+      "100 g de mantequilla",
+      "2 huevos",
+      "Sal al gusto",
+      "Un chorrito de leche"
+    ],
+    "preparacion": [
+      "Mezcla el almidón de achira con el queso rallado y la sal.",
+      "Agrega la mantequilla blanda y los huevos, y amasa.",
+      "Añade leche poco a poco hasta tener una masa suave que no se pegue.",
+      "Forma bastoncitos delgados y ponlos en una bandeja engrasada.",
+      "Hornea a 180 °C unos 20 minutos, hasta que queden doraditos y crocantes."
+    ],
+    "imagen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Bizcocho_de_achira.png",
+      "autor": "Tyrion Altamira",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Bizcocho_de_achira.png"
+    }
+  },
+  {
+    "id": "obleas",
+    "nombre": "Obleas",
+    "region": "Todo el país",
+    "descripcion": "Dos galletas delgadas y redondas pegadas con arequipe, y si quiere con queso, mora o crema. El dulce de parque y de calle más colombiano.",
+    "ingredientes": [
+      "Obleas (galletas de oblea)",
+      "Arequipe",
+      "Queso rallado (opcional)",
+      "Mermelada de mora (opcional)",
+      "Crema de leche o chips de chocolate (opcional)"
+    ],
+    "preparacion": [
+      "Unta una oblea con una capa generosa de arequipe.",
+      "Agrega lo que quieras encima: queso rallado, mermelada de mora o crema.",
+      "Tapa con otra oblea untada de arequipe por dentro.",
+      "Presiona suave para que pegue y cómetela de una, antes de que se ablande."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Obleas_y_solteritas.jpg/960px-Obleas_y_solteritas.jpg",
+      "autor": "Xemenendura",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Obleas_y_solteritas.jpg"
+    }
+  },
+  {
+    "id": "arroz-con-camarones",
+    "nombre": "Arroz con camarones",
+    "region": "Costa Caribe",
+    "descripcion": "Arroz sofrito con camarones, hogao y especias, servido con patacón o tajadas de maduro y limón. Plato de playa en La Guajira, el Magdalena y toda la costa.",
+    "ingredientes": [
+      "2 tazas de arroz",
+      "500 g de camarones pelados",
+      "Cebolla, ají dulce, pimentón y ajo picados",
+      "2 tomates picados",
+      "Achiote o color",
+      "Caldo de camarón o agua",
+      "Limón, cilantro y sal"
+    ],
+    "preparacion": [
+      "Saltea los camarones con ajo y sal un par de minutos, y sácalos.",
+      "En la misma olla sofríe cebolla, ají dulce, pimentón y tomate con achiote.",
+      "Agrega el arroz, revuelve y añade el caldo caliente.",
+      "Cocina tapado a fuego bajo hasta que el arroz esté casi seco.",
+      "Mezcla los camarones con el arroz, deja reposar 5 minutos y termina con cilantro.",
+      "Sirve con patacones o tajadas de maduro y limón."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Arroz_con_camarones-Palomino.jpg/960px-Arroz_con_camarones-Palomino.jpg",
+      "autor": "ADRYGIL",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Arroz_con_camarones-Palomino.jpg"
+    }
   }
 ]
