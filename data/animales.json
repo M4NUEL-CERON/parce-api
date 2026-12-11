@@ -15,6 +15,18 @@
       "Puede vivir más de 50 años.",
       "En Colombia quedan pocos; desde 1989 se han liberado cóndores criados en zoológicos de Estados Unidos."
     ],
+    "departamentos": [
+      "boyaca",
+      "cundinamarca",
+      "santander",
+      "norte-de-santander",
+      "caldas",
+      "risaralda",
+      "tolima",
+      "huila",
+      "cauca",
+      "narino"
+    ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/AndeanCondorMale.jpg/960px-AndeanCondorMale.jpg",
       "autor": "Greg Hume",
@@ -37,6 +49,24 @@
       "Come sobre todo plantas: bromelias, frailejones y frutos.",
       "Trepa muy bien y arma plataformas en los árboles para comer y descansar.",
       "Riega semillas por donde pasa, así ayuda a mantener el bosque."
+    ],
+    "departamentos": [
+      "antioquia",
+      "boyaca",
+      "cundinamarca",
+      "bogota",
+      "meta",
+      "caldas",
+      "risaralda",
+      "quindio",
+      "tolima",
+      "huila",
+      "cauca",
+      "valle-del-cauca",
+      "narino",
+      "santander",
+      "norte-de-santander",
+      "putumayo"
     ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tremarctos_ornatus_in_Jardim_Zool%C3%B3gico_de_Curitiba.jpg/960px-Tremarctos_ornatus_in_Jardim_Zool%C3%B3gico_de_Curitiba.jpg",
@@ -62,6 +92,24 @@
       "Cada jaguar tiene un patrón de manchas único, como una huella digital.",
       "Para muchos pueblos indígenas es un animal sagrado."
     ],
+    "departamentos": [
+      "amazonas",
+      "caqueta",
+      "putumayo",
+      "guaviare",
+      "guainia",
+      "vaupes",
+      "meta",
+      "casanare",
+      "arauca",
+      "vichada",
+      "choco",
+      "antioquia",
+      "cordoba",
+      "bolivar",
+      "cauca",
+      "narino"
+    ],
     "imagen": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Standing_jaguar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "autor": "USFWS",
@@ -83,6 +131,12 @@
       "Tiene membranas entre los dedos y nada muy bien.",
       "Se esconde bajo el agua varios minutos cuando lo asustan.",
       "Es tan tranquilo que las aves se le paran encima."
+    ],
+    "departamentos": [
+      "meta",
+      "casanare",
+      "arauca",
+      "vichada"
     ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Capybaracropped.jpg/960px-Capybaracropped.jpg",
@@ -107,6 +161,17 @@
       "Las vértebras del cuello no las tiene soldadas: puede girar la cabeza.",
       "Se ve fácil en Puerto Nariño y los lagos de Tarapoto."
     ],
+    "departamentos": [
+      "amazonas",
+      "putumayo",
+      "caqueta",
+      "guaviare",
+      "guainia",
+      "meta",
+      "casanare",
+      "arauca",
+      "vichada"
+    ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Amazonas-Flussdelfin_Orinoko3.jpg/960px-Amazonas-Flussdelfin_Orinoko3.jpg",
       "autor": "Oceancetaceen",
@@ -130,6 +195,13 @@
       "Vive en familia y entre todos cargan a las crías.",
       "Lo amenazan la tala del bosque y el tráfico de mascotas."
     ],
+    "departamentos": [
+      "cordoba",
+      "sucre",
+      "bolivar",
+      "atlantico",
+      "antioquia"
+    ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/1_cotton_top_tamarin.jpg/960px-1_cotton_top_tamarin.jpg",
       "autor": "Chensiyuan",
@@ -151,6 +223,9 @@
       "El veneno lo tiene en la piel, y el de una sola rana alcanza para matar a varias personas.",
       "Los emberá untaban con él los dardos de sus cerbatanas.",
       "En cautiverio pierde el veneno, porque lo saca de lo que come en la selva."
+    ],
+    "departamentos": [
+      "cauca"
     ],
     "imagen": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Schrecklicherpfeilgiftfrosch-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -174,6 +249,12 @@
       "Viaja más de 8.000 km desde la Antártida.",
       "Los machos cantan canciones largas que cambian con los años."
     ],
+    "departamentos": [
+      "choco",
+      "valle-del-cauca",
+      "cauca",
+      "narino"
+    ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Humpback_whale_breaching_off_Cabo_San_Lucas.jpg/960px-Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
       "autor": "Juan Cruzado Cortés",
@@ -195,6 +276,17 @@
       "Es pariente lejana del caballo y del rinoceronte.",
       "Le dicen la jardinera del bosque porque riega semillas con su estiércol.",
       "Usa su trompa corta para arrancar hojas y oler."
+    ],
+    "departamentos": [
+      "tolima",
+      "caldas",
+      "risaralda",
+      "quindio",
+      "valle-del-cauca",
+      "huila",
+      "cauca",
+      "narino",
+      "putumayo"
     ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tapirus_pinchaque_portrait.jpg/960px-Tapirus_pinchaque_portrait.jpg",
@@ -219,6 +311,18 @@
       "Forma pareja para toda la vida.",
       "Come arcilla de las orillas de los ríos para neutralizar toxinas de las semillas."
     ],
+    "departamentos": [
+      "amazonas",
+      "caqueta",
+      "putumayo",
+      "guaviare",
+      "guainia",
+      "vaupes",
+      "meta",
+      "casanare",
+      "arauca",
+      "vichada"
+    ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg/960px-Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg",
       "autor": "Charles J. Sharp",
@@ -240,6 +344,12 @@
       "Es uno de los reptiles más amenazados del planeta.",
       "En la Estación Roberto Franco, en Villavicencio, crían caimanes para devolverlos a los ríos.",
       "Las hembras entierran los huevos en playas de arena en la época seca."
+    ],
+    "departamentos": [
+      "meta",
+      "casanare",
+      "arauca",
+      "vichada"
     ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Orinoco_Crocodile.jpg/960px-Orinoco_Crocodile.jpg",
@@ -263,6 +373,12 @@
       "Tiene el pico en forma de gancho, como un ave.",
       "Comprar objetos de carey es ilegal en Colombia."
     ],
+    "departamentos": [
+      "san-andres",
+      "la-guajira",
+      "magdalena",
+      "bolivar"
+    ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Eretmochelys-imbricata-K%C3%A9lonia-2.JPG/960px-Eretmochelys-imbricata-K%C3%A9lonia-2.JPG",
       "autor": "Thierry Caro",
@@ -274,7 +390,7 @@
     "id": "paujil-de-pico-azul",
     "nombre": "Paujil de pico azul",
     "nombre_cientifico": "Crax alberti",
-    "region": "Antioquia, Santander y Bolívar",
+    "region": "Antioquia, Santander, Boyacá y Bolívar",
     "estado": "En peligro crítico (CR)",
     "descripcion": "Ave grande y negra con el pico azul. Solo vive en Colombia y es una de las aves más amenazadas del país.",
     "habitat": [
@@ -285,6 +401,12 @@
       "Pasa casi todo el día en el suelo buscando frutos.",
       "Es tímido y muy difícil de ver.",
       "Lo amenaza la tala de los bosques para potreros."
+    ],
+    "departamentos": [
+      "antioquia",
+      "santander",
+      "boyaca",
+      "bolivar"
     ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Crax_alberti_183179794.jpg/960px-Crax_alberti_183179794.jpg",
@@ -307,6 +429,28 @@
       "Aúlla al amanecer para avisar a otros grupos dónde está su territorio.",
       "Usa la cola como una mano más para colgarse.",
       "Come hojas y pasa buena parte del día descansando."
+    ],
+    "departamentos": [
+      "antioquia",
+      "boyaca",
+      "caldas",
+      "cundinamarca",
+      "huila",
+      "tolima",
+      "santander",
+      "meta",
+      "casanare",
+      "arauca",
+      "vichada",
+      "caqueta",
+      "putumayo",
+      "amazonas",
+      "guaviare",
+      "cordoba",
+      "bolivar",
+      "cesar",
+      "magdalena",
+      "la-guajira"
     ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Alouatta_seniculus_Sorocaba.JPG/960px-Alouatta_seniculus_Sorocaba.JPG",
@@ -331,6 +475,21 @@
       "Puede girar la cabeza casi 270 grados.",
       "En tierra casi no camina, pero nada bien."
     ],
+    "departamentos": [
+      "antioquia",
+      "atlantico",
+      "bolivar",
+      "cesar",
+      "choco",
+      "cordoba",
+      "magdalena",
+      "sucre",
+      "santander",
+      "meta",
+      "caqueta",
+      "putumayo",
+      "amazonas"
+    ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bicho-pregui%C3%A7a_3.jpg/960px-Bicho-pregui%C3%A7a_3.jpg",
       "autor": "Daniella Maraschiello",
@@ -354,6 +513,18 @@
       "Pegan el nido de barro a las rocas, de ahí el nombre.",
       "Comen frutos y riegan las semillas por el bosque."
     ],
+    "departamentos": [
+      "antioquia",
+      "caldas",
+      "risaralda",
+      "quindio",
+      "valle-del-cauca",
+      "tolima",
+      "huila",
+      "cauca",
+      "narino",
+      "putumayo"
+    ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Andean_cock-of-the-rock_%28Rupicola_peruvianus_sanguinolentus%29_male_Antioquia.jpg/960px-Andean_cock-of-the-rock_%28Rupicola_peruvianus_sanguinolentus%29_male_Antioquia.jpg",
       "autor": "Charles J. Sharp",
@@ -375,6 +546,17 @@
       "Puede pesar más de 500 kilos.",
       "Come decenas de kilos de plantas acuáticas al día.",
       "Se cree que los marineros lo confundían con sirenas."
+    ],
+    "departamentos": [
+      "atlantico",
+      "bolivar",
+      "magdalena",
+      "cesar",
+      "cordoba",
+      "sucre",
+      "antioquia",
+      "choco",
+      "santander"
     ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Manatee_with_calf.PD_-_colour_corrected.jpg/960px-Manatee_with_calf.PD_-_colour_corrected.jpg",
@@ -398,6 +580,12 @@
       "Camina sobre los nudillos para cuidar sus garras.",
       "Con esas garras se defiende hasta de un jaguar."
     ],
+    "departamentos": [
+      "meta",
+      "casanare",
+      "arauca",
+      "vichada"
+    ],
     "imagen": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Myresluger2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "autor": "Malene Thyssen",
@@ -420,6 +608,10 @@
       "La forma de la cabeza le ayuda a ver mejor y a detectar presas.",
       "No ataca a los buzos: Malpelo es un destino de buceo famoso.",
       "Está en peligro por la pesca para quitarle las aletas."
+    ],
+    "departamentos": [
+      "valle-del-cauca",
+      "cauca"
     ],
     "imagen": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg/960px-Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg",

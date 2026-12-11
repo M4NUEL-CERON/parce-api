@@ -28,6 +28,11 @@ test('animales: foto con licencia, estado UICN y filtro por estado', () => {
   const animales = llamar('/api/animales').body;
   assert.ok(animales.every((a) => a.imagen.url && a.imagen.licencia && /\((LC|NT|VU|EN|CR)\)$/.test(a.estado) && a.habitat.length && a.datos.length));
   assert.ok(llamar('/api/animales?estado=peligro').body.every((a) => /\((EN|CR)\)$/.test(a.estado)));
+  const deptos = llamar('/api/departamentos').body.map((d) => d.id);
+  assert.ok(animales.every((a) => a.departamentos.length && a.departamentos.every((d) => deptos.includes(d))));
+  assert.ok(deptos.every((d) => animales.some((a) => a.departamentos.includes(d))), 'cada departamento tiene al menos un animal en el mapa');
+  assert.deepEqual(llamar('/api/animales?departamentos=rana').body, []);
+  assert.ok(llamar('/api/animales?departamentos=cauca').body.some((a) => a.id === 'rana-dorada'));
 });
 test('coincidencia exacta manda sobre la parcial', () => {
   const santander = llamar('/api/municipios?departamento=santander').body;

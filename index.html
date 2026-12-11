@@ -155,6 +155,7 @@
     .aqui > span { display: block; color: var(--muted); font-size: .9rem; margin-bottom: 12px; }
     .aqui ul { margin: 0 0 14px; padding-left: 20px; } .aqui ul:last-child { margin-bottom: 0; }
     .aqui li { margin: 4px 0; }
+    .etiquetas.animales li { border-color: var(--verde); color: var(--verde); }
     .enlace { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-align: left; cursor: pointer; text-decoration: underline wavy var(--amarillo); text-underline-offset: 4px; }
     .enlace:hover { text-decoration-color: var(--rojo); }
     .enlace:focus-visible { outline: 3px solid var(--azul); outline-offset: 2px; border-radius: 4px; }
@@ -564,8 +565,8 @@
       (s === 'pacifico' && d.region === 'Pacífica') || (s === 'eje cafetero' && CAFETERO.includes(d.id))));
 
     async function iniciar() {
-      const [topo, deptos, rios, capitales] = await Promise.all(
-        ['/mapa/colombia.topo.json', '/api/departamentos', '/api/rios', '/api/municipios?capital=true'].map((u) => fetch(u).then((r) => r.json())),
+      const [topo, deptos, rios, capitales, animales] = await Promise.all(
+        ['/mapa/colombia.topo.json', '/api/departamentos', '/api/rios', '/api/municipios?capital=true', '/api/animales'].map((u) => fetch(u).then((r) => r.json())),
       );
       const porId = Object.fromEntries(deptos.map((d) => [d.id, d]));
       const rioNombre = Object.fromEntries(rios.map((r) => [r.id, r.nombre]));
@@ -591,6 +592,7 @@
           <span class="region"></span><h3></h3><p class="capital"></p>
           <dl class="cifras">${cifra('Población 2026', num.format(d.poblacion_2026))}${cifra('Superficie', num.format(d.superficie_km2) + ' km²')}${cifra('Habitantes por km²', num.format(Math.round(d.poblacion_2026 / d.superficie_km2)))}${cifra('Municipios', d.municipios)}</dl>
           <h4>Ríos principales</h4><ul class="etiquetas"></ul>
+          <h4>Animales</h4><ul class="etiquetas animales"></ul>
           <h4>Municipios más poblados</h4><ul class="poblados"><li>Cargando…</li></ul>
           <p class="api">Código DANE ${d.codigo} · <a href="/api/departamentos/${d.id}">/api/departamentos/${d.id}</a></p>`;
         f.querySelector('.region').textContent = 'Región ' + d.region;
@@ -599,6 +601,10 @@
         const ul = f.querySelector('.etiquetas');
         if (d.rios.length) ul.replaceChildren(...d.rios.map((r) => Object.assign(document.createElement('li'), { textContent: rioNombre[r] })));
         else ul.outerHTML = '<p class="capital">Ninguno de los ríos del mapa pasa por aquí.</p>';
+        f.querySelector('.animales').replaceChildren(...animales.filter((a) => a.departamentos.includes(id)).map((a) => {
+          const li = document.createElement('li'), b = Object.assign(document.createElement('button'), { className: 'enlace', textContent: a.nombre });
+          b.onclick = () => abrirAnimal(a); li.append(b); return li;
+        }));
         if (aqui?.departamento === id && locales) {
           const caja = f.querySelector('.aqui');
           caja.hidden = false;
