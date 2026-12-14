@@ -619,5 +619,428 @@
       "licencia": "CC BY 2.0",
       "fuente": "https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_shark_(Sphyrna_lewini)_Costa_Rica_(cropped).jpg"
     }
+  },
+  {
+    "id": "colibri-pico-espada",
+    "nombre": "Colibrí pico de espada",
+    "nombre_cientifico": "Ensifera ensifera",
+    "region": "Andes",
+    "estado": "Preocupación menor (LC)",
+    "descripcion": "El único pájaro con el pico más largo que el resto del cuerpo. Lo usa para tomar néctar de flores largas y colgantes.",
+    "habitat": [
+      "Bosques altoandinos, más o menos entre 2.500 y 3.500 metros"
+    ],
+    "datos": [
+      "Para acicalarse usa las patas, porque con el pico no alcanza.",
+      "Descansa con el pico apuntando hacia arriba para no perder el equilibrio.",
+      "Colombia tiene más de 160 especies de colibríes."
+    ],
+    "departamentos": [
+      "antioquia",
+      "boyaca",
+      "cundinamarca",
+      "bogota",
+      "caldas",
+      "risaralda",
+      "quindio",
+      "tolima",
+      "huila",
+      "cauca",
+      "valle-del-cauca",
+      "narino",
+      "santander",
+      "norte-de-santander",
+      "putumayo"
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Sword-billed_hummingbird_%28male%29_at_Guango_Lodge%2C_Ecuador_%2821310837273%29.jpg/960px-Sword-billed_hummingbird_%28male%29_at_Guango_Lodge%2C_Ecuador_%2821310837273%29.jpg",
+      "autor": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "licencia": "CC BY 2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Sword-billed_hummingbird_(male)_at_Guango_Lodge,_Ecuador_(21310837273).jpg"
+    }
+  },
+  {
+    "id": "guacharo",
+    "nombre": "Guácharo",
+    "nombre_cientifico": "Steatornis caripensis",
+    "region": "Huila",
+    "estado": "Preocupación menor (LC)",
+    "descripcion": "Ave nocturna que vive en cuevas y se orienta en la oscuridad con chasquidos, como los murciélagos.",
+    "habitat": [
+      "Cuevas de las montañas, como la del Parque Nacional Cueva de los Guácharos, el primer parque nacional de Colombia (1960)"
+    ],
+    "datos": [
+      "Es la única ave nocturna del mundo que come solo frutos.",
+      "Sale de noche a buscar frutos de palmas y aguacatillos.",
+      "Dentro de la cueva, sus gritos son ensordecedores."
+    ],
+    "departamentos": [
+      "huila"
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Oilbirds.jpg/960px-Oilbirds.jpg",
+      "autor": "The Lilac Breasted Roller",
+      "licencia": "CC BY 2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Oilbirds.jpg"
+    }
+  },
+  {
+    "id": "aguila-arpia",
+    "nombre": "Águila arpía",
+    "nombre_cientifico": "Harpia harpyja",
+    "region": "Amazonía y Pacífico",
+    "estado": "Vulnerable (VU)",
+    "descripcion": "Una de las águilas más poderosas del mundo: sus garras traseras miden como las de un oso grizzly.",
+    "habitat": [
+      "Selvas altas de la Amazonía y el Chocó"
+    ],
+    "datos": [
+      "Caza perezosos y monos en la copa de los árboles.",
+      "Hace el nido en los árboles más altos de la selva, como la ceiba.",
+      "Una pareja cría un solo pichón cada dos o tres años."
+    ],
+    "departamentos": [
+      "amazonas",
+      "caqueta",
+      "putumayo",
+      "guaviare",
+      "guainia",
+      "vaupes",
+      "choco",
+      "antioquia"
+    ],
+    "imagen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Harpia_harpyja_001_800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "autor": "birdphotos.com",
+      "licencia": "CC BY 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Harpia_harpyja_001_800.jpg"
+    }
+  },
+  {
+    "id": "tigrillo",
+    "nombre": "Tigrillo (ocelote)",
+    "nombre_cientifico": "Leopardus pardalis",
+    "region": "Todo el país (tierra caliente)",
+    "estado": "Preocupación menor (LC)",
+    "descripcion": "Felino mediano de manchas, más o menos del tamaño de un perro pequeño. En Colombia le dicen tigrillo.",
+    "habitat": [
+      "Selvas, bosques de galería y manglares de casi todo el país"
+    ],
+    "datos": [
+      "Caza de noche: ratones, zarigüeyas, aves y reptiles.",
+      "Pasa el día dormido en las ramas o en huecos de árboles.",
+      "Durante años lo cazaron por su piel."
+    ],
+    "departamentos": [
+      "amazonas",
+      "caqueta",
+      "putumayo",
+      "guaviare",
+      "guainia",
+      "vaupes",
+      "meta",
+      "casanare",
+      "arauca",
+      "vichada",
+      "choco",
+      "antioquia",
+      "cordoba",
+      "sucre",
+      "bolivar",
+      "magdalena",
+      "cesar",
+      "la-guajira",
+      "santander",
+      "cauca",
+      "narino",
+      "valle-del-cauca"
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/016_Ocelot_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/960px-016_Ocelot_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "autor": "Giles Laurent",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:016_Ocelot_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
+    }
+  },
+  {
+    "id": "puma",
+    "nombre": "Puma",
+    "nombre_cientifico": "Puma concolor",
+    "region": "Andes, Llanos y Amazonía",
+    "estado": "Preocupación menor (LC)",
+    "descripcion": "El felino que vive en más lugares de América, de Canadá a la Patagonia. En Colombia va del nivel del mar hasta el páramo.",
+    "habitat": [
+      "Páramos, bosques andinos, sabanas y selvas"
+    ],
+    "datos": [
+      "No ruge: maúlla, silba y gruñe.",
+      "Puede saltar más de 5 metros de alto.",
+      "Es de un solo color, pero las crías nacen con manchas."
+    ],
+    "departamentos": [
+      "antioquia",
+      "boyaca",
+      "cundinamarca",
+      "bogota",
+      "caldas",
+      "risaralda",
+      "quindio",
+      "tolima",
+      "huila",
+      "cauca",
+      "valle-del-cauca",
+      "narino",
+      "santander",
+      "norte-de-santander",
+      "putumayo",
+      "meta",
+      "casanare",
+      "arauca",
+      "vichada",
+      "amazonas",
+      "caqueta",
+      "guaviare",
+      "guainia",
+      "vaupes"
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Mountain_Lion_in_Glacier_National_Park.jpg/960px-Mountain_Lion_in_Glacier_National_Park.jpg",
+      "autor": "National Park Service",
+      "licencia": "Public domain",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Mountain_Lion_in_Glacier_National_Park.jpg"
+    }
+  },
+  {
+    "id": "nutria-gigante",
+    "nombre": "Nutria gigante",
+    "nombre_cientifico": "Pteronura brasiliensis",
+    "region": "Amazonía y Orinoquía",
+    "estado": "En peligro (EN)",
+    "descripcion": "La nutria más grande del mundo: puede medir 1,8 metros. En los Llanos y la Amazonía le dicen perro de agua.",
+    "habitat": [
+      "Ríos y lagos de aguas tranquilas en la Amazonía y la Orinoquía"
+    ],
+    "datos": [
+      "Vive en familias de hasta diez y pescan en grupo.",
+      "Cada una tiene en el cuello una mancha clara distinta, como una huella.",
+      "Casi desaparece por la cacería de su piel en el siglo XX."
+    ],
+    "departamentos": [
+      "amazonas",
+      "caqueta",
+      "putumayo",
+      "guaviare",
+      "guainia",
+      "vaupes",
+      "meta",
+      "casanare",
+      "arauca",
+      "vichada"
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Giant_otters_%28Pteronura_brasiliensis%29.jpg/960px-Giant_otters_%28Pteronura_brasiliensis%29.jpg",
+      "autor": "Charles J. Sharp",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Giant_otters_(Pteronura_brasiliensis).jpg"
+    }
+  },
+  {
+    "id": "babilla",
+    "nombre": "Babilla",
+    "nombre_cientifico": "Caiman crocodilus",
+    "region": "Costa Caribe, Llanos y Amazonía",
+    "estado": "Preocupación menor (LC)",
+    "descripcion": "El caimán más común de Colombia. Tiene un hueso entre los ojos que parece el puente de unas gafas.",
+    "habitat": [
+      "Ciénagas, caños, ríos y lagunas de tierra caliente"
+    ],
+    "datos": [
+      "Mide entre 1,5 y 2,5 metros.",
+      "Cuando hace mucho calor se queda con la boca abierta para refrescarse.",
+      "En Colombia hay criaderos autorizados para usar su piel sin cazarla en el monte."
+    ],
+    "departamentos": [
+      "atlantico",
+      "bolivar",
+      "cesar",
+      "cordoba",
+      "la-guajira",
+      "magdalena",
+      "sucre",
+      "antioquia",
+      "santander",
+      "meta",
+      "casanare",
+      "arauca",
+      "vichada",
+      "amazonas",
+      "caqueta",
+      "putumayo",
+      "guaviare",
+      "guainia",
+      "vaupes"
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Caiman_crocodilus_llanos.JPG/960px-Caiman_crocodilus_llanos.JPG",
+      "autor": "Berrucomons",
+      "licencia": "CC BY-SA 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Caiman_crocodilus_llanos.JPG"
+    }
+  },
+  {
+    "id": "anaconda",
+    "nombre": "Anaconda",
+    "nombre_cientifico": "Eunectes murinus",
+    "region": "Amazonía y Orinoquía",
+    "estado": "Preocupación menor (LC)",
+    "descripcion": "La serpiente más pesada del mundo: una hembra puede pasar de 100 kilos.",
+    "habitat": [
+      "Esteros, caños y ríos de los Llanos y la Amazonía"
+    ],
+    "datos": [
+      "No es venenosa: atrapa a sus presas enrollándose y apretando.",
+      "Pasa casi todo el tiempo en el agua.",
+      "Las hembras son mucho más grandes que los machos."
+    ],
+    "departamentos": [
+      "meta",
+      "casanare",
+      "arauca",
+      "vichada",
+      "amazonas",
+      "caqueta",
+      "putumayo",
+      "guaviare",
+      "guainia",
+      "vaupes"
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Sucuri_verde.jpg/960px-Sucuri_verde.jpg",
+      "autor": "MKAMPIS",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Sucuri_verde.jpg"
+    }
+  },
+  {
+    "id": "mono-arana-cafe",
+    "nombre": "Mono araña café",
+    "nombre_cientifico": "Ateles hybridus",
+    "region": "Valle del Magdalena",
+    "estado": "En peligro crítico (CR)",
+    "descripcion": "Mono de brazos larguísimos que se mueve por las ramas colgado de la cola. Es uno de los primates más amenazados del mundo.",
+    "habitat": [
+      "Bosques del valle del río Magdalena y la serranía de San Lucas"
+    ],
+    "datos": [
+      "La punta de la cola no tiene pelo, como la yema de un dedo, para agarrarse mejor.",
+      "Come sobre todo frutos maduros y riega las semillas.",
+      "Ha perdido la mayor parte de su bosque por la ganadería."
+    ],
+    "departamentos": [
+      "antioquia",
+      "caldas",
+      "santander",
+      "boyaca",
+      "bolivar",
+      "cesar",
+      "norte-de-santander"
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/BrownSpiderMonkey_%28edit2%29.jpg/960px-BrownSpiderMonkey_%28edit2%29.jpg",
+      "autor": "http://www.birdphotos.com edit by Fir0002",
+      "licencia": "CC BY-SA 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:BrownSpiderMonkey_(edit2).jpg"
+    }
+  },
+  {
+    "id": "tucan-pico-iris",
+    "nombre": "Tucán pico iris",
+    "nombre_cientifico": "Ramphastos sulfuratus",
+    "region": "Norte del país",
+    "estado": "Preocupación menor (LC)",
+    "descripcion": "Tucán de pico enorme con los colores del arcoíris: verde, naranja, rojo y azul.",
+    "habitat": [
+      "Bosques húmedos del norte de Colombia, del Urabá al Caribe"
+    ],
+    "datos": [
+      "El pico es grande pero liviano: por dentro es como una esponja de hueso.",
+      "Le sirve para alcanzar frutos lejanos y para soltar calor.",
+      "Duerme con el pico escondido debajo del ala."
+    ],
+    "departamentos": [
+      "choco",
+      "antioquia",
+      "cordoba",
+      "sucre",
+      "bolivar"
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Keel-billed_toucan_%28Ramphastos_sulfuratus_sulfuratus%29_on_foxtail_palm_%28Wodyetia_bifurcata%29_Cayo.jpg/960px-Keel-billed_toucan_%28Ramphastos_sulfuratus_sulfuratus%29_on_foxtail_palm_%28Wodyetia_bifurcata%29_Cayo.jpg",
+      "autor": "Charles J. Sharp",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Keel-billed_toucan_(Ramphastos_sulfuratus_sulfuratus)_on_foxtail_palm_(Wodyetia_bifurcata)_Cayo.jpg"
+    }
+  },
+  {
+    "id": "loro-orejiamarillo",
+    "nombre": "Loro orejiamarillo",
+    "nombre_cientifico": "Ognorhynchus icterotis",
+    "region": "Andes (palma de cera)",
+    "estado": "En peligro (EN)",
+    "descripcion": "Loro verde de mejillas amarillas que depende de la palma de cera, el árbol nacional. A finales de los noventa quedaban menos de cien.",
+    "habitat": [
+      "Bosques andinos con palma de cera, en la cordillera Central"
+    ],
+    "datos": [
+      "Anida y duerme en los troncos huecos de la palma de cera.",
+      "Para cuidarlo se pidió no cortar palma de cera para el Domingo de Ramos.",
+      "Gracias a la conservación hoy son más de mil."
+    ],
+    "departamentos": [
+      "tolima",
+      "quindio",
+      "antioquia",
+      "risaralda"
+    ],
+    "imagen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ognorhynchus_icterotis_-Colombia-8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "autor": "Francesco Veronesi",
+      "licencia": "CC BY-SA 2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Ognorhynchus_icterotis_-Colombia-8.jpg"
+    }
+  },
+  {
+    "id": "pava-hedionda",
+    "nombre": "Pava hedionda (hoatzín)",
+    "nombre_cientifico": "Opisthocomus hoazin",
+    "region": "Amazonía y Orinoquía",
+    "estado": "Preocupación menor (LC)",
+    "descripcion": "Ave que parece prehistórica: digiere las hojas fermentándolas, como una vaca, y por eso huele feo.",
+    "habitat": [
+      "Orillas de ríos, caños y lagunas de los Llanos y la Amazonía"
+    ],
+    "datos": [
+      "Los pichones tienen garras en las alas para trepar por las ramas.",
+      "Si un pichón ve peligro, se tira al agua y después vuelve a subir.",
+      "Vuela mal y casi siempre se queda cerca de su árbol."
+    ],
+    "departamentos": [
+      "meta",
+      "casanare",
+      "arauca",
+      "vichada",
+      "amazonas",
+      "caqueta",
+      "putumayo",
+      "guaviare",
+      "guainia",
+      "vaupes"
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg/960px-Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg",
+      "autor": "Charles J. Sharp",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Hoatzin_(Opisthocomus_hoazin)_Rio_Napo.jpg"
+    }
   }
 ]
