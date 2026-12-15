@@ -1190,5 +1190,362 @@
       "licencia": "CC0",
       "fuente": "https://commons.wikimedia.org/wiki/File:Secando_casabe.JPG"
     }
+  },
+  {
+    "id": "arroz-de-lisa",
+    "nombre": "Arroz de lisa",
+    "region": "Barranquilla y Atlántico",
+    "descripcion": "Arroz amarillo con lisa salada y desmenuzada, el almuerzo de los barranquilleros. Se sirve con bollo de yuca, ensalada y suero.",
+    "ingredientes": [
+      "2 tazas de arroz",
+      "500 g de lisa salada y seca",
+      "Cebolla, ají dulce, pimentón y ajo picados",
+      "1 tomate picado",
+      "Achiote o color",
+      "Comino y sal"
+    ],
+    "preparacion": [
+      "Deja la lisa en agua varias horas, cambiando el agua, para quitarle la sal.",
+      "Cocínala en agua, guarda ese caldo y desmenúzala sin espinas.",
+      "Sofríe cebolla, ají dulce, pimentón, ajo y tomate con achiote y comino.",
+      "Agrega la lisa y el arroz, revuelve y añade el caldo de la lisa.",
+      "Cocina tapado a fuego bajo hasta que el arroz esté listo.",
+      "Sirve con bollo de yuca, ensalada y suero."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Arroz_de_liza.jpg/960px-Arroz_de_liza.jpg",
+      "autor": "Jdvillalobos",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Arroz_de_liza.jpg"
+    }
+  },
+  {
+    "id": "butifarra-soledena",
+    "nombre": "Butifarra soledeña",
+    "region": "Atlántico",
+    "descripcion": "Bolitas de carne de res y cerdo amarradas en hilera, cocidas y servidas con limón. Los vendedores de Soledad las pregonan por la calle.",
+    "ingredientes": [
+      "500 g de carne de res",
+      "250 g de tocino de cerdo",
+      "Sal y pimienta negra",
+      "Ajo",
+      "Tripa delgada para embutir",
+      "Limón y bollo limpio para acompañar"
+    ],
+    "preparacion": [
+      "Muele la carne y el tocino juntos.",
+      "Sazona con bastante sal, pimienta y ajo machacado.",
+      "Embute la mezcla en la tripa y amárrala cada pocos centímetros para formar bolitas.",
+      "Cocínalas en agua hirviendo unos 40 minutos.",
+      "Sirve con limón exprimido y bollo limpio."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Butifarras_solede%C3%B1as.jpg/960px-Butifarras_solede%C3%B1as.jpg",
+      "autor": "Jdvillalobos",
+      "licencia": "CC BY 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Butifarras_solede%C3%B1as.jpg"
+    }
+  },
+  {
+    "id": "bollo-limpio",
+    "nombre": "Bollo limpio",
+    "region": "Costa Caribe",
+    "descripcion": "Masa de maíz blanco envuelta en hoja y cocida. Es el pan de la costa: acompaña la butifarra, el queso costeño y el suero.",
+    "ingredientes": [
+      "500 g de maíz blanco seco",
+      "Sal al gusto",
+      "Hojas de mazorca o de bijao"
+    ],
+    "preparacion": [
+      "Remoja el maíz desde la noche anterior y cocínalo hasta que ablande.",
+      "Muélelo hasta tener una masa lisa.",
+      "Amasa con sal y forma bollos alargados.",
+      "Envuélvelos en las hojas y amárralos.",
+      "Cocínalos en agua hirviendo alrededor de una hora."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Bollo_limpio.jpg/960px-Bollo_limpio.jpg",
+      "autor": "Jdvillalobos",
+      "licencia": "CC BY 3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Bollo_limpio.jpg"
+    }
+  },
+  {
+    "id": "cocadas",
+    "nombre": "Cocadas",
+    "region": "Costa Caribe",
+    "descripcion": "Dulces de coco rallado con azúcar o panela, que venden las palenqueras en Cartagena. Las hay blancas, de panela, de guayaba o de leche.",
+    "ingredientes": [
+      "2 cocos rallados",
+      "2 tazas de azúcar o panela rallada",
+      "1 taza de leche o agua de coco",
+      "Canela en astilla",
+      "Una pizca de sal"
+    ],
+    "preparacion": [
+      "Cocina el azúcar o la panela con la leche o el agua de coco y la canela hasta hacer un melado.",
+      "Agrega el coco rallado y la sal.",
+      "Revuelve sin parar a fuego medio hasta que la mezcla se despegue de la olla.",
+      "Saca porciones con una cuchara sobre una superficie engrasada.",
+      "Déjalas enfriar y secar."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Cocadas_colombianas_by_P_R.png/960px-Cocadas_colombianas_by_P_R.png",
+      "autor": "P R",
+      "licencia": "CC BY 2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cocadas_colombianas_by_P_R.png"
+    }
+  },
+  {
+    "id": "cayeye",
+    "nombre": "Cayeye",
+    "region": "Magdalena",
+    "descripcion": "Guineo verde cocido y machacado con mantequilla y queso costeño, con un guiso de tomate y cebolla encima. Desayuno de Santa Marta y Ciénaga.",
+    "ingredientes": [
+      "4 guineos verdes",
+      "2 cucharadas de mantequilla",
+      "Queso costeño rallado",
+      "2 tomates y 1 cebolla picados",
+      "Ajo, comino y sal"
+    ],
+    "preparacion": [
+      "Pela los guineos y cocínalos en agua con sal hasta que estén blandos.",
+      "Macháquelos con la mantequilla y un poco del agua de cocción.",
+      "Sofríe el tomate, la cebolla y el ajo con comino y sal para el guiso.",
+      "Sirve el cayeye con el guiso encima y bastante queso costeño rallado."
+    ],
+    "imagen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Cayeye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "autor": "Jdvillalobos",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Cayeye.jpg"
+    }
+  },
+  {
+    "id": "papa-criolla",
+    "nombre": "Papa criolla",
+    "region": "Bogotá, Cundinamarca y Boyacá",
+    "descripcion": "Papita amarilla y cremosa de la sabana, frita o cocida con sal. No falta al lado del ajiaco, la fritanga o el asado.",
+    "ingredientes": [
+      "1 kg de papa criolla",
+      "Sal",
+      "Aceite para freír (opcional)"
+    ],
+    "preparacion": [
+      "Lava bien las papas, sin pelarlas.",
+      "Cocínalas en agua con sal unos 15 minutos, o fríelas enteras en aceite caliente hasta que doren.",
+      "Escúrrelas y échales sal.",
+      "Sírvelas calientes, con ají o al lado del plato fuerte."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Papa_criolla_colombiana.jpg/960px-Papa_criolla_colombiana.jpg",
+      "autor": "Cristian Borquez from Santiago de Chile, Chile",
+      "licencia": "CC BY 2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Papa_criolla_colombiana.jpg"
+    }
+  },
+  {
+    "id": "pandequeso",
+    "nombre": "Pandequeso",
+    "region": "Antioquia",
+    "descripcion": "Rosquitas de almidón de yuca y queso, crocantes por fuera y suaves por dentro. Las venden en panaderías de toda Antioquia.",
+    "ingredientes": [
+      "500 g de almidón de yuca",
+      "300 g de queso costeño o cuajada rallada",
+      "1 huevo",
+      "1 cucharada de azúcar",
+      "Un chorrito de leche"
+    ],
+    "preparacion": [
+      "Mezcla el almidón con el queso rallado y el azúcar.",
+      "Agrega el huevo y amasa.",
+      "Añade leche de a poquito hasta que la masa no se pegue a las manos.",
+      "Forma rosquitas o panecillos.",
+      "Hornea a 200 °C unos 20 minutos, hasta que doren."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Pandequeso-antioquia.jpg/960px-Pandequeso-antioquia.jpg",
+      "autor": "Ahoraes",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Pandequeso-antioquia.jpg"
+    }
+  },
+  {
+    "id": "tamal-santandereano",
+    "nombre": "Tamal santandereano",
+    "region": "Santander",
+    "descripcion": "Tamal envuelto en hoja de plátano con masa de maíz, garbanzos, carne de cerdo, pollo y tocino. Se come al desayuno con chocolate.",
+    "ingredientes": [
+      "1 kg de masa de maíz",
+      "1 taza de garbanzos cocidos",
+      "500 g de carne de cerdo",
+      "1 pechuga de pollo",
+      "Tocino",
+      "Cebolla larga, ajo, comino y achiote",
+      "Hojas de plátano"
+    ],
+    "preparacion": [
+      "Haz un hogao con cebolla, ajo, comino y achiote.",
+      "Mezcla parte del hogao con la masa de maíz y caldo hasta que quede suave.",
+      "Corta las carnes en trozos y adóbalas con el resto del hogao.",
+      "Sobre las hojas pon masa, garbanzos, cerdo, pollo y tocino, y tapa con más masa.",
+      "Envuelve, amarra y cocina en agua hirviendo unas 3 horas."
+    ],
+    "imagen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Tamal_santandereano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "autor": "Jdvillalobos",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Tamal_santandereano.jpg"
+    }
+  },
+  {
+    "id": "hormigas-culonas",
+    "nombre": "Hormigas culonas",
+    "region": "Santander",
+    "descripcion": "Reinas de hormiga arriera tostadas con sal, crocantes como maní. Se recogen en abril y mayo con las primeras lluvias, en Barichara y San Gil.",
+    "ingredientes": [
+      "Hormigas culonas (reinas)",
+      "Sal",
+      "Agua"
+    ],
+    "preparacion": [
+      "Quítales las alas, las patas y la cabeza.",
+      "Déjalas un rato en agua con sal.",
+      "Escúrrelas y tuéstalas en un tiesto de barro o una sartén, revolviendo a fuego medio.",
+      "Cuando estén crocantes, échales sal y sírvelas como pasaboca."
+    ],
+    "imagen": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Hormigas_Culonas_from_Santander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "autor": "Verse, The Anonymous",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Hormigas_Culonas_from_Santander.jpg"
+    }
+  },
+  {
+    "id": "aguapanela",
+    "nombre": "Aguapanela",
+    "region": "Todo el país",
+    "descripcion": "Panela disuelta en agua: fría con limón para el calor, o caliente con queso y pan para el frío. La bebida más colombiana después del tinto.",
+    "ingredientes": [
+      "1 panela",
+      "2 litros de agua",
+      "Limones (para la fría)",
+      "Queso fresco y pan (para la caliente)"
+    ],
+    "preparacion": [
+      "Parte la panela en trozos y hiérvela en el agua hasta que se disuelva.",
+      "Para tomarla fría, déjala enfriar y sírvela con hielo y limón.",
+      "Para tomarla caliente, sírvela recién hecha con un pedazo de queso adentro y pan al lado."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Aguapanela-Colombiana-3-2.jpg/960px-Aguapanela-Colombiana-3-2.jpg",
+      "autor": "Mappa Stellae",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Aguapanela-Colombiana-3-2.jpg"
+    }
+  },
+  {
+    "id": "calentado",
+    "nombre": "Calentado",
+    "region": "Todo el país (sobre todo al desayuno)",
+    "descripcion": "Lo que sobró de la noche: arroz y fríjoles recalentados en sartén, con huevo, arepa y chorizo. El desayuno de los domingos.",
+    "ingredientes": [
+      "2 tazas de arroz del día anterior",
+      "1 taza de fríjoles cocidos",
+      "Hogao o cebolla y tomate picados",
+      "Huevos",
+      "Arepas",
+      "Chorizo o carne (opcional)"
+    ],
+    "preparacion": [
+      "Sofríe un poco de hogao en una sartén.",
+      "Agrega el arroz y los fríjoles y revuelve hasta que se calienten y se doren un poco.",
+      "Fríe los huevos aparte y asa las arepas.",
+      "Sirve el calentado con el huevo encima, la arepa y el chorizo."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Calentado.jpg/960px-Calentado.jpg",
+      "autor": "Xaymacan",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Calentado.jpg"
+    }
+  },
+  {
+    "id": "manjar-blanco",
+    "nombre": "Manjar blanco",
+    "region": "Valle del Cauca",
+    "descripcion": "Dulce de leche espeso con arroz, cocinado por horas en paila de cobre y revuelto con mecedor. Se sirve en mate en diciembre.",
+    "ingredientes": [
+      "4 litros de leche",
+      "1 kg de azúcar",
+      "1/2 taza de arroz remojado y molido",
+      "Canela en astilla",
+      "1/2 cucharadita de bicarbonato"
+    ],
+    "preparacion": [
+      "Pon a hervir la leche con la canela y el bicarbonato en una paila grande.",
+      "Agrega el arroz molido disuelto en un poco de leche.",
+      "Añade el azúcar y revuelve sin parar con mecedor de madera a fuego medio.",
+      "Cocina unas 3 o 4 horas, hasta que espese y se vea el fondo de la paila al revolver.",
+      "Sírvelo en mates o pocillos cuando enfríe."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Manjar_Blanco_del_Valle_01.jpg/960px-Manjar_Blanco_del_Valle_01.jpg",
+      "autor": "Remux",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Manjar_Blanco_del_Valle_01.jpg"
+    }
+  },
+  {
+    "id": "sopa-de-carantanta",
+    "nombre": "Sopa de carantanta",
+    "region": "Cauca",
+    "descripcion": "Sopa de Popayán espesada con carantantas, las costras de maíz tostado que quedan en el fondo de la olla al hacer masa. Se acompaña con ají de maní.",
+    "ingredientes": [
+      "2 tazas de carantantas",
+      "500 g de papa colorada",
+      "Hogao con achiote y ajo",
+      "1,5 litros de caldo de carne",
+      "Cilantro y sal",
+      "Ají de maní"
+    ],
+    "preparacion": [
+      "Cocina las papas en el caldo hasta que estén casi blandas.",
+      "Agrega el hogao con achiote y ajo.",
+      "Echa las carantantas trituradas con la mano y deja hervir unos minutos para que espese.",
+      "Termina con cilantro y sirve con ají de maní."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Sopa_de_Carantanta_0.jpg/960px-Sopa_de_Carantanta_0.jpg",
+      "autor": "Xemenendura",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Sopa_de_Carantanta_0.jpg"
+    }
+  },
+  {
+    "id": "insulsos",
+    "nombre": "Insulsos",
+    "region": "Tolima y Huila",
+    "descripcion": "Dulce de maíz, panela y canela cuajado en hoja de bijao. Se prepara en Semana Santa.",
+    "ingredientes": [
+      "2 tazas de harina de maíz o fécula de maíz",
+      "1 panela",
+      "4 tazas de agua",
+      "Canela y clavos de olor",
+      "Hojas de bijao"
+    ],
+    "preparacion": [
+      "Hierve el agua con la panela, la canela y los clavos hasta hacer un melado.",
+      "Cuélalo y agrega la harina disuelta en un poco de agua fría.",
+      "Revuelve sin parar a fuego medio hasta que espese como una colada muy densa.",
+      "Sirve porciones sobre las hojas de bijao y envuélvelas.",
+      "Deja enfriar hasta que cuajen."
+    ],
+    "imagen": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Insulsos.jpg/960px-Insulsos.jpg",
+      "autor": "WIKIRAICES",
+      "licencia": "CC BY-SA 4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Insulsos.jpg"
+    }
   }
 ]

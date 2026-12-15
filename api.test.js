@@ -13,7 +13,7 @@ test('ruta reescrita por vercel', () => assert.equal(llamar('/api?ruta=dichos/no
 test('busca sin tildes', () => assert.ok(llamar('/api/dichos?q=CAMARON').body.length >= 1));
 test('filtra por campo', () => {
   const tolima = llamar('/api/platos?region=tolima').body;
-  assert.deepEqual(tolima.map((p) => p.id), ['lechona', 'tamal-tolimense', 'champus']); // champús es de varias regiones
+  assert.deepEqual(tolima.map((p) => p.id), ['lechona', 'tamal-tolimense', 'champus', 'insulsos']); // champús es de varias regiones
   for (const r of ['valle del cauca', 'narino']) assert.ok(llamar(`/api/platos?region=${r}`).body.some((p) => p.id === 'champus'));
   assert.deepEqual(llamar('/api/platos?region=casanare').body.map((p) => p.id), ['ternera-a-la-llanera', 'cachapa']);
   assert.deepEqual(llamar('/api/platos?region=narino').body.map((p) => p.id), ['champus', 'cuy-asado', 'hervido-pastuso']);
