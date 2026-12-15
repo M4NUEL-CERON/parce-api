@@ -21,7 +21,7 @@ test('filtra por campo', () => {
   assert.ok(llamar('/api/platos?region=bogota').body.some((p) => p.id === 'ajiaco')); // sin tilde
   assert.deepEqual(llamar('/api/platos?region=tolima&q=arveja').body.map((p) => p.id), ['lechona', 'tamal-tolimense']);
   assert.deepEqual(llamar('/api/platos?region=narnia').body, []);
-  assert.deepEqual(llamar('/api/dichos?region=antioquia').body.map((d) => d.id), ['hagale-pues', 'ave-maria-pues', 'que-mas-pues', 'que-charro', 'pispo', 'parce', 'cucho', 'montanero', 'embejucarse', 'mecato', 'que-jartera', 'corotos', 'embolatarse']);
+  assert.deepEqual(llamar('/api/dichos?region=antioquia').body.map((d) => d.id), ['hagale-pues', 'ave-maria-pues', 'que-mas-pues', 'que-charro', 'pispo', 'parce', 'cucho', 'montanero', 'embejucarse', 'mecato', 'que-jartera', 'corotos', 'embolatarse', 'ome', 'que-berraquera', 'arriero-somos', 'vea-pues', 'mane', 'cacharrear', 'falton', 'camajan', 'mas-paisa-que-una-arepa', 'entrador', 'toche', 'carriel', 'gurbia']);
 });
 test('cada dicho tiene región', () => assert.ok(llamar('/api/dichos').body.every((d) => d.region)));
 test('animales: foto con licencia, estado UICN y filtro por estado', () => {
